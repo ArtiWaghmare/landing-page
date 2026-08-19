@@ -36,7 +36,7 @@ app/
 components/
   LandingPage.jsx         Page composition; hands each section its content slice
   layout/
-    Header.jsx            Sticky nav, mobile sheet, EN/HI switcher, amber CTA
+    Header.jsx            Sticky nav, mobile sheet, EN/HI switcher, yellow CTA
     LanguageSwitcher.jsx  Accessible locale dropdown
     Footer.jsx            Link columns, newsletter, social
   sections/
@@ -52,7 +52,7 @@ components/
   ui/
     Button.jsx            Single button primitive (variants + sizes)
     Icon.jsx              Inline SVG icon set
-    Logo.jsx              Two-tone brand lockup
+    Logo.jsx              Brand lockup (supplied artwork + tagline)
     SectionHeading.jsx    Shared eyebrow/title/subtitle block
 
 content/
@@ -83,7 +83,7 @@ content.hi.json ─┘
 
 `LandingPage` reads the active dictionary once and passes each section only the branch it needs (`content.hero`, `content.trust`, …).
 
-The only strings that stay in code are non-translatable identifiers: icon names, anchor targets, and the hero asset path.
+The only strings that stay in code are non-translatable identifiers: icon names, anchor targets, and asset paths.
 
 ---
 
@@ -104,7 +104,7 @@ The only strings that stay in code are non-translatable identifiers: icon names,
 
 The dropdown, the `<html lang>` handling and the parity check all pick it up automatically. `npm run check:content` exits non-zero if the dictionaries ever drift apart — the failure mode that otherwise ships silently as an `undefined` string.
 
-Note that the logo splits `jobz` / `shala` for its two-tone treatment. That split is a styling concern in `Logo.jsx`, not markup in the content files, so `brand` stays a single translatable string and non-Latin scripts render whole.
+Note that the logo is artwork, and artwork does not translate. The image is fixed; only its `alt` text and the tagline beneath it follow the active locale.
 
 ---
 
