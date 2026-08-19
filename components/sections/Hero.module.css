@@ -1,8 +1,15 @@
 .hero {
+  background: var(--c-bg);
+}
+
+/* Artwork band. Proportioned to the prototype: roughly 3:1 at desktop. */
+.stage {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: var(--c-bg);
+  display: flex;
+  align-items: center;
+  min-height: clamp(360px, 32vw, 470px);
 }
 
 /* --- Backdrop layers ------------------------------------------------------ */
@@ -25,7 +32,7 @@
   inset-inline: 0;
   inset-block-end: 0;
   z-index: -4;
-  height: min(62%, 340px);
+  height: min(62%, 300px);
   opacity: 0.9;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 300' preserveAspectRatio='none'%3E%3Cpath fill='%23001a29' d='M0 300V220h60v30h50v-60h40v40h40v-70h25v-40l15-60 8-50 8 50 14 60v40h30v50h40v-40h50v60h40v-30h50v-50h30v40h40v50h50v-60h50v30h50v-70h30v40h40v40h50v-50h50v40h50v-50h40v40h50v40h50v-60h50v40h50v-70h40v40h50v40h50v-40h50v30h60v30h40v50z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
@@ -69,40 +76,38 @@
   background:
     linear-gradient(
       98deg,
-      rgba(0, 23, 37, 0.95) 0%,
-      rgba(0, 23, 37, 0.88) 28%,
-      rgba(0, 23, 37, 0.52) 48%,
-      rgba(0, 23, 37, 0.12) 66%,
-      rgba(0, 23, 37, 0) 82%
+      rgba(0, 23, 37, 0.94) 0%,
+      rgba(0, 23, 37, 0.86) 26%,
+      rgba(0, 23, 37, 0.48) 46%,
+      rgba(0, 23, 37, 0.1) 64%,
+      rgba(0, 23, 37, 0) 80%
     ),
-    linear-gradient(180deg, rgba(0, 23, 37, 0.42) 0%, transparent 22%, rgba(0, 18, 29, 0.72) 100%);
+    linear-gradient(180deg, rgba(0, 23, 37, 0.34) 0%, transparent 24%, rgba(0, 18, 29, 0.6) 100%);
 }
 
 /* --- Copy ----------------------------------------------------------------- */
 
 .inner {
   position: relative;
-  display: flex;
-  align-items: center;
-  min-height: clamp(420px, 42vw, 560px);
-  padding-block: clamp(40px, 5vw, 72px);
+  width: 100%;
+  padding-block: clamp(32px, 3.4vw, 48px);
 }
 
 .copy {
-  max-width: 620px;
+  max-width: 520px;
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 26px;
-  padding: 7px 15px;
+  gap: 7px;
+  margin-bottom: 20px;
+  padding: 6px 13px;
   border: 1px solid var(--c-border-strong);
   border-radius: var(--r-sm);
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(6px);
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--c-ink-2);
@@ -113,10 +118,10 @@
 }
 
 .title {
-  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+  font-size: clamp(1.75rem, 2.9vw, 2.6rem);
   font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
   color: #fff;
 }
 
@@ -130,10 +135,10 @@
 }
 
 .subtitle {
-  max-width: 470px;
-  margin-top: 20px;
-  font-size: 0.875rem;
-  line-height: 1.75;
+  max-width: 420px;
+  margin-top: 16px;
+  font-size: 0.8125rem;
+  line-height: 1.72;
   color: var(--c-body);
   text-wrap: pretty;
 }
@@ -142,35 +147,36 @@
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 30px;
+  margin-top: 26px;
 }
 
-/* --- Capability chips ----------------------------------------------------- */
+/* --- Capability strip ----------------------------------------------------- */
 
-.chipsWrap {
+.chipsBand {
   position: relative;
-  padding-bottom: 22px;
+  background: var(--c-bg);
+  border-top: 1px solid var(--c-border);
 }
 
 .chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 30px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 10px clamp(20px, 3.4vw, 44px);
+  padding-block: 14px;
 }
 
 .chip {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   color: var(--c-ink-2);
 }
 
 .chip svg {
   color: var(--c-accent);
+  flex-shrink: 0;
 }
 
 /* --- Responsive ----------------------------------------------------------- */
@@ -201,11 +207,11 @@
 }
 
 @media (max-width: 520px) {
-  .actions > a {
-    width: 100%;
+  .stage {
+    min-height: 420px;
   }
 
-  .chips {
-    gap: 10px 20px;
+  .actions > a {
+    width: 100%;
   }
 }

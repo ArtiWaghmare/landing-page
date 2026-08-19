@@ -11,66 +11,72 @@ export default function Hero({ content }) {
 
   return (
     <section className={styles.hero} id="top">
-      {/* Fallback scene, drawn in CSS. It shows through until the exported
-          artwork is in place, and sits behind it afterwards. */}
-      <div className={styles.sky} aria-hidden="true" />
-      <div className={styles.bolts} aria-hidden="true" />
-      <div className={styles.skyline} aria-hidden="true" />
+      {/* The artwork band. Backdrop layers are scoped here so they never
+          stretch behind the capability strip below. */}
+      <div className={styles.stage}>
+        {/* Fallback scene in CSS — shows through until the exported artwork
+            is in place, and sits behind it afterwards. */}
+        <div className={styles.sky} aria-hidden="true" />
+        <div className={styles.bolts} aria-hidden="true" />
+        <div className={styles.skyline} aria-hidden="true" />
 
-      {/* The LCP element: eager + high priority, and served as AVIF/WebP at
-          the size the viewport actually needs. Decorative — the headline
-          carries the meaning — so alt is empty, which also means the CSS
-          scene simply shows through if the artwork is ever missing. */}
-      <div className={styles.photo} aria-hidden="true">
-        <Image
-          src={HERO_IMAGE}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          quality={82}
-          className={styles.photoImg}
-        />
-      </div>
+        {/* The LCP element: eager + high priority, served as AVIF/WebP at the
+            size the viewport actually needs. Decorative — the headline
+            carries the meaning — so alt is empty. */}
+        <div className={styles.photo} aria-hidden="true">
+          <Image
+            src={HERO_IMAGE}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            quality={82}
+            className={styles.photoImg}
+          />
+        </div>
 
-      <div className={styles.veil} aria-hidden="true" />
+        <div className={styles.veil} aria-hidden="true" />
 
-      <div className={`container ${styles.inner}`}>
-        <div className={styles.copy}>
-          <p className={styles.badge}>
-            <Icon name="sparkle" size={13} />
-            {badge}
-          </p>
+        <div className={`container ${styles.inner}`}>
+          <div className={styles.copy}>
+            <p className={styles.badge}>
+              <Icon name="sparkle" size={12} />
+              {badge}
+            </p>
 
-          <h1 className={styles.title}>
-            {titleLead} <em className={styles.italic}>{titleItalic}</em>{' '}
-            <span className={styles.accent}>{titleAccent}</span>
-          </h1>
+            <h1 className={styles.title}>
+              {titleLead} <em className={styles.italic}>{titleItalic}</em>{' '}
+              <span className={styles.accent}>{titleAccent}</span>
+            </h1>
 
-          <p className={styles.subtitle}>{subtitle}</p>
+            <p className={styles.subtitle}>{subtitle}</p>
 
-          <div className={styles.actions}>
-            <Button href="#request" variant="primary" size="md">
-              {ctaPrimary}
-              <Icon name="arrowRight" size={16} />
-            </Button>
-            <Button href="#profile" variant="secondary" size="md">
-              {ctaSecondary}
-              <Icon name="arrowRight" size={16} />
-            </Button>
+            <div className={styles.actions}>
+              <Button href="#request" variant="primary" size="md">
+                {ctaPrimary}
+                <Icon name="arrowRight" size={16} />
+              </Button>
+              <Button href="#profile" variant="secondary" size="md">
+                {ctaSecondary}
+                <Icon name="arrowRight" size={16} />
+              </Button>
+            </div>
           </div>
         </div>
       </div>
 
-      <div className={`container ${styles.chipsWrap}`}>
-        <ul className={styles.chips}>
-          {chips.map((chip) => (
-            <li key={chip.id} className={styles.chip}>
-              <Icon name="sparkle" size={13} />
-              {chip.label}
-            </li>
-          ))}
-        </ul>
+      {/* Capability strip on its own darker band. */}
+      <div className={styles.chipsBand}>
+        <div className="container">
+          <ul className={styles.chips}>
+            {chips.map((chip) => (
+              <li key={chip.id} className={styles.chip}>
+                <Icon name="sparkle" size={12} />
+                {chip.label}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
