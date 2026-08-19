@@ -29,7 +29,7 @@ export default function Hero({ content }) {
             alt=""
             fill
             priority
-            sizes="100vw"
+            sizes="(max-width: 900px) 100vw, 70vw"
             quality={82}
             className={styles.photoImg}
           />
