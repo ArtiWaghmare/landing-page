@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Jobzshala — Find Your Dream Job",
+    "description": "Jobzshala connects ambitious professionals with India's fastest-growing companies. Search thousands of verified openings and apply in one click.",
+    "localeName": "English",
+    "localeShort": "EN"
+  },
+
+  "nav": {
+    "brand": "Jobzshala",
+    "skipToContent": "Skip to main content",
+    "menuLabel": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageLabel": "Change language",
+    "links": [
+      { "id": "jobs", "label": "Find Jobs", "href": "#jobs" },
+      { "id": "categories", "label": "Categories", "href": "#categories" },
+      { "id": "how", "label": "How It Works", "href": "#how-it-works" },
+      { "id": "testimonials", "label": "Success Stories", "href": "#testimonials" }
+    ],
+    "login": "Log In",
+    "signup": "Sign Up Free"
+  },
+
+  "hero": {
+    "badge": "Over 12,000 new jobs added this week",
+    "titleLead": "Find the job that",
+    "titleHighlight": "moves your career",
+    "titleTrail": "forward",
+    "subtitle": "Search verified openings from 8,000+ hiring companies. Build a profile once, apply everywhere, and track every application in one place.",
+    "search": {
+      "keywordLabel": "Job title or keyword",
+      "keywordPlaceholder": "e.g. Frontend Developer",
+      "locationLabel": "Location",
+      "locationPlaceholder": "e.g. Bengaluru",
+      "submit": "Search Jobs"
+    },
+    "popularLabel": "Trending:",
+    "popular": ["Remote", "Fresher", "React Developer", "Data Analyst"],
+    "stats": [
+      { "id": "jobs", "value": "45K+", "label": "Live job openings" },
+      { "id": "companies", "value": "8,200", "label": "Hiring companies" },
+      { "id": "hired", "value": "1.2M", "label": "Candidates hired" },
+      { "id": "rating", "value": "4.8/5", "label": "Average rating" }
+    ],
+    "card": {
+      "title": "Senior Product Designer",
+      "company": "Northwind Labs",
+      "meta": "Remote · Full-time",
+      "salary": "₹18–26 LPA",
+      "match": "94% profile match",
+      "applied": "Application sent"
+    }
+  },
+
+  "logos": {
+    "title": "Trusted by teams hiring at scale",
+    "companies": ["Northwind", "Vertexa", "Lumora", "Finpeak", "Zentro", "Aurelia"]
+  },
+
+  "categories": {
+    "title": "Explore roles by category",
+    "subtitle": "Pick a field and see what's open right now. Every listing is verified before it goes live.",
+    "viewAll": "Browse all categories",
+    "openingsSuffix": "openings",
+    "items": [
+      { "id": "engineering", "icon": "code", "name": "Software & Engineering", "count": "12,480" },
+      { "id": "design", "icon": "pen", "name": "Design & Creative", "count": "3,210" },
+      { "id": "marketing", "icon": "megaphone", "name": "Marketing & Growth", "count": "5,640" },
+      { "id": "sales", "icon": "chart", "name": "Sales & Business", "count": "7,905" },
+      { "id": "finance", "icon": "wallet", "name": "Finance & Accounting", "count": "4,120" },
+      { "id": "hr", "icon": "users", "name": "Human Resources", "count": "2,380" },
+      { "id": "support", "icon": "headset", "name": "Customer Support", "count": "6,015" },
+      { "id": "healthcare", "icon": "heart", "name": "Healthcare & Life Sciences", "count": "3,760" }
+    ]
+  },
+
+  "jobs": {
+    "title": "Featured openings",
+    "subtitle": "Handpicked roles from companies actively interviewing this week.",
+    "viewAll": "View all jobs",
+    "apply": "Apply Now",
+    "saveLabel": "Save this job",
+    "postedPrefix": "Posted",
+    "items": [
+      {
+        "id": "frontend-northwind",
+        "role": "Senior Frontend Developer",
+        "company": "Northwind Labs",
+        "logoText": "N",
+        "location": "Bengaluru, India",
+        "type": "Full-time",
+        "salary": "₹24–34 LPA",
+        "posted": "2 days ago",
+        "tags": ["React", "TypeScript", "Next.js"],
+        "featured": true,
+        "featuredLabel": "Urgently hiring"
+      },
+      {
+        "id": "product-designer-vertexa",
+        "role": "Product Designer",
+        "company": "Vertexa",
+        "logoText": "V",
+        "location": "Remote",
+        "type": "Full-time",
+        "salary": "₹18–26 LPA",
+        "posted": "4 days ago",
+        "tags": ["Figma", "Design Systems", "Research"],
+        "featured": false,
+        "featuredLabel": ""
+      },
+      {
+        "id": "data-analyst-lumora",
+        "role": "Data Analyst",
+        "company": "Lumora",
+        "logoText": "L",
+        "location": "Pune, India",
+        "type": "Hybrid",
+        "salary": "₹12–18 LPA",
+        "posted": "1 day ago",
+        "tags": ["SQL", "Python", "Power BI"],
+        "featured": true,
+        "featuredLabel": "New"
+      },
+      {
+        "id": "backend-finpeak",
+        "role": "Backend Engineer",
+        "company": "Finpeak",
+        "logoText": "F",
+        "location": "Hyderabad, India",
+        "type": "Full-time",
+        "salary": "₹20–30 LPA",
+        "posted": "6 days ago",
+        "tags": ["Node.js", "PostgreSQL", "AWS"],
+        "featured": false,
+        "featuredLabel": ""
+      },
+      {
+        "id": "growth-zentro",
+        "role": "Growth Marketing Manager",
+        "company": "Zentro",
+        "logoText": "Z",
+        "location": "Mumbai, India",
+        "type": "Full-time",
+        "salary": "₹15–22 LPA",
+        "posted": "3 days ago",
+        "tags": ["SEO", "Paid Ads", "Analytics"],
+        "featured": false,
+        "featuredLabel": ""
+      },
+      {
+        "id": "hr-aurelia",
+        "role": "HR Business Partner",
+        "company": "Aurelia",
+        "logoText": "A",
+        "location": "Delhi NCR, India",
+        "type": "Full-time",
+        "salary": "₹14–20 LPA",
+        "posted": "5 days ago",
+        "tags": ["Talent", "Culture", "Policy"],
+        "featured": false,
+        "featuredLabel": ""
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "Three steps to your next offer",
+    "subtitle": "No endless forms. Set up once and let the right roles come to you.",
+    "steps": [
+      {
+        "id": "profile",
+        "number": "01",
+        "icon": "user",
+        "title": "Build your profile",
+        "description": "Upload your résumé and we'll fill in the details automatically. It takes about four minutes."
+      },
+      {
+        "id": "match",
+        "number": "02",
+        "icon": "target",
+        "title": "Get matched",
+        "description": "Our matching engine ranks openings against your skills, salary range, and preferred location."
+      },
+      {
+        "id": "apply",
+        "number": "03",
+        "icon": "send",
+        "title": "Apply and track",
+        "description": "Apply in one click and follow every application from screening through to the final offer."
+      }
+    ]
+  },
+
+  "features": {
+    "eyebrow": "Why Jobzshala",
+    "title": "Built for people who take their careers seriously",
+    "subtitle": "The tools you actually need, without the noise of a typical job board.",
+    "items": [
+      {
+        "id": "verified",
+        "icon": "shield",
+        "title": "Verified employers only",
+        "description": "Every company is checked before posting, so you never waste time on a listing that goes nowhere."
+      },
+      {
+        "id": "alerts",
+        "icon": "bell",
+        "title": "Instant job alerts",
+        "description": "Get notified the moment a role matching your profile goes live — usually within minutes."
+      },
+      {
+        "id": "salary",
+        "icon": "wallet",
+        "title": "Transparent salaries",
+        "description": "Real pay bands on every listing, benchmarked against what companies actually offer in your city."
+      },
+      {
+        "id": "resume",
+        "icon": "sparkle",
+        "title": "Free résumé review",
+        "description": "Detailed feedback on formatting, keywords, and impact from recruiters who hire in your field."
+      }
+    ]
+  },
+
+  "testimonials": {
+    "eyebrow": "Success stories",
+    "title": "People who found their fit",
+    "subtitle": "A few of the 1.2 million candidates hired through Jobzshala.",
+    "items": [
+      {
+        "id": "ananya",
+        "quote": "I had been applying for four months with nothing to show for it. Jobzshala's résumé review pointed out what was wrong in a single afternoon, and I signed an offer three weeks later.",
+        "name": "Ananya Iyer",
+        "role": "Frontend Developer at Northwind Labs",
+        "initials": "AI"
+      },
+      {
+        "id": "rohit",
+        "quote": "The salary bands were the difference. I walked into negotiation knowing the range for my role in Pune and came out with 30% more than I would have asked for.",
+        "name": "Rohit Deshmukh",
+        "role": "Data Analyst at Lumora",
+        "initials": "RD"
+      },
+      {
+        "id": "meera",
+        "quote": "Alerts actually work here. I got a notification for a role that matched my profile, applied on my phone during lunch, and had a screening call the same evening.",
+        "name": "Meera Nair",
+        "role": "Product Designer at Vertexa",
+        "initials": "MN"
+      }
+    ]
+  },
+
+  "cta": {
+    "title": "Your next role is already posted",
+    "subtitle": "Join 1.2 million professionals who stopped scrolling job boards and started getting matched. Free forever for candidates.",
+    "primary": "Create Free Account",
+    "secondary": "Post a Job",
+    "note": "No credit card required · Takes under 4 minutes"
+  },
+
+  "footer": {
+    "brand": "Jobzshala",
+    "description": "Connecting ambitious professionals with companies worth working for, across every major city in India.",
+    "newsletter": {
+      "title": "Job alerts in your inbox",
+      "description": "One weekly email with roles matched to your profile. No spam.",
+      "placeholder": "you@example.com",
+      "emailLabel": "Email address",
+      "submit": "Subscribe"
+    },
+    "columns": [
+      {
+        "id": "candidates",
+        "title": "For Candidates",
+        "links": ["Browse Jobs", "Career Advice", "Résumé Builder", "Salary Guide"]
+      },
+      {
+        "id": "employers",
+        "title": "For Employers",
+        "links": ["Post a Job", "Search Résumés", "Pricing", "Hiring Solutions"]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "links": ["About Us", "Careers", "Press", "Contact"]
+      },
+      {
+        "id": "legal",
+        "title": "Legal",
+        "links": ["Privacy Policy", "Terms of Service", "Cookie Policy", "Trust & Safety"]
+      }
+    ],
+    "socialLabel": "Follow Jobzshala",
+    "social": [
+      { "id": "linkedin", "label": "LinkedIn" },
+      { "id": "twitter", "label": "X" },
+      { "id": "instagram", "label": "Instagram" },
+      { "id": "youtube", "label": "YouTube" }
+    ],
+    "copyright": "© 2026 Jobzshala. All rights reserved."
+  }
+}
