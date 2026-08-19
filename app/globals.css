@@ -6,6 +6,7 @@
 
 :root {
   /* Jobzshala colour styles, taken from the prototype. */
+  --c-brand-blue-950: #001423;
   --c-brand-blue-900: #002235;
   --c-brand-blue: #00b2ff; /* Jobzshala Blue/400 */
   --c-brand-yellow: #ffc600; /* Jobzshala Yellow/400 */
