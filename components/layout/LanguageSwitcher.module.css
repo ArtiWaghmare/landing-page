@@ -1,0 +1,77 @@
+.root {
+  position: relative;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--r-pill);
+  background: var(--c-white);
+  color: var(--c-ink-2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.trigger:hover {
+  border-color: var(--c-primary);
+  color: var(--c-primary);
+}
+
+.current {
+  min-width: 20px;
+}
+
+.chev,
+.chevOpen {
+  transition: transform 0.18s ease;
+}
+
+.chevOpen {
+  transform: rotate(180deg);
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: 60;
+  min-width: 160px;
+  padding: 6px;
+  background: var(--c-white);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--r-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--c-ink-2);
+  text-align: start;
+}
+
+.option:hover {
+  background: var(--c-surface);
+}
+
+.optionActive {
+  color: var(--c-primary);
+  font-weight: 600;
+}
+
+/* Inline variant used inside the open mobile menu. */
+.compact .menu {
+  inset-inline-end: auto;
+  inset-inline-start: 0;
+}

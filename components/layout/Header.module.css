@@ -1,0 +1,134 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.scrolled {
+  border-bottom-color: var(--c-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: var(--header-h);
+}
+
+.brand {
+  flex-shrink: 0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline-start: 12px;
+}
+
+.link {
+  padding: 8px 14px;
+  border-radius: var(--r-pill);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--c-ink-2);
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.link:hover {
+  background: var(--c-surface-2);
+  color: var(--c-primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-inline-start: auto;
+}
+
+.burger {
+  display: none;
+  margin-inline-start: auto;
+  padding: 8px;
+  color: var(--c-ink);
+  border-radius: var(--r-sm);
+}
+
+/* --- Mobile sheet --------------------------------------------------------- */
+
+.sheet {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .nav,
+  .actions {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .sheet {
+    display: block;
+    position: fixed;
+    inset: var(--header-h) 0 0;
+    padding: 20px var(--gutter) 40px;
+    background: var(--c-white);
+    border-top: 1px solid var(--c-border);
+    overflow-y: auto;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .sheetOpen {
+    opacity: 1;
+    transform: none;
+  }
+
+  .sheetNav {
+    display: grid;
+    gap: 2px;
+    margin-bottom: 24px;
+  }
+
+  .sheetLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 4px;
+    border-bottom: 1px solid var(--c-border);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--c-ink);
+  }
+
+  .sheetLink svg {
+    color: var(--c-muted);
+  }
+
+  .sheetActions {
+    display: grid;
+    gap: 12px;
+    justify-items: stretch;
+  }
+
+  .sheetActions > div:first-child {
+    justify-self: start;
+    margin-bottom: 4px;
+  }
+}
+
+@media (min-width: 981px) {
+  .login {
+    display: inline-flex;
+  }
+}
