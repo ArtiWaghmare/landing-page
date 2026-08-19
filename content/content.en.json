@@ -127,37 +127,21 @@
     ]
   },
 
-  "features": {
-    "eyebrow": "Why Jobzshala",
-    "titleLead": "Built for the way the Gulf actually",
-    "titleAccent": "hires",
-    "subtitle": "Enterprise workforce infrastructure, not a job board with a Gulf filter.",
-    "items": [
-      {
-        "id": "ai",
-        "icon": "sparkle",
-        "title": "AI recruiter expertise",
-        "description": "Requirements are matched on trade competency and deployment history, not keyword overlap."
-      },
-      {
-        "id": "verified",
-        "icon": "shield",
-        "title": "Verified workforce only",
-        "description": "Every profile clears identity, certification and medical checks before it reaches your shortlist."
-      },
-      {
-        "id": "coverage",
-        "icon": "globe",
-        "title": "Six-country coverage",
-        "description": "One contract and one compliance model across the UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain."
-      },
-      {
-        "id": "visibility",
-        "icon": "chart",
-        "title": "Real-time visibility",
-        "description": "Track requisitions, mobilisation and on-site attendance without chasing an agency for updates."
-      }
-    ]
+  "whyChoose": {
+    "titleLead": "Why GCC Employers",
+    "titleItalic": "Choose",
+    "titleAccent": "Jobzshala",
+    "panelTitle": "More Than Recruitment. Workforce Infrastructure.",
+    "capabilities": [
+      "AI Candidate Matching",
+      "Recruiter-Verified Profiles",
+      "Video Resume Screening",
+      "Real-Time Hiring Dashboard",
+      "Cross-Border Hiring Support",
+      "Deployment Tracking"
+    ],
+    "quote": "We don't send thousands of resumes. We deliver verified, job-ready workforce",
+    "cta": "Full Capability List"
   },
 
   "testimonials": {
