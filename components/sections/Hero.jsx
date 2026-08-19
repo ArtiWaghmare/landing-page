@@ -12,6 +12,7 @@ export default function Hero({ content }) {
           real photography on top; if the file is absent nothing breaks. */}
       <div className={styles.sky} aria-hidden="true" />
       <div className={styles.bolts} aria-hidden="true" />
+      <div className={styles.skyline} aria-hidden="true" />
       <div className={styles.photo} aria-hidden="true" />
       <div className={styles.veil} aria-hidden="true" />
 

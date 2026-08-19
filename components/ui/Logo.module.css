@@ -1,38 +1,45 @@
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
 }
 
 .text {
   display: flex;
   flex-direction: column;
-  line-height: 1.05;
+  align-items: flex-start;
 }
 
 .word {
-  font-size: 1.3rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.5rem;
   font-weight: 800;
-  letter-spacing: -0.035em;
+  line-height: 1;
+  letter-spacing: -0.04em;
   color: #fff;
 }
 
-.accent {
-  color: var(--c-primary);
+/* Amber slab carrying the second half of the wordmark. */
+.badge {
+  margin-inline-start: 1px;
+  padding: 2px 7px 3px;
+  border-radius: 6px;
+  background: var(--c-primary);
+  color: var(--c-on-primary);
 }
 
 .tagline {
-  margin-top: 3px;
+  margin-top: 5px;
   font-size: 0.5rem;
   font-weight: 500;
-  letter-spacing: 0.03em;
-  color: var(--c-body);
+  letter-spacing: 0.02em;
+  color: var(--c-ink-2);
   white-space: nowrap;
 }
 
 @media (max-width: 420px) {
   .word {
-    font-size: 1.15rem;
+    font-size: 1.25rem;
   }
   .tagline {
     display: none;
