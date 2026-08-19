@@ -5,33 +5,45 @@
    ========================================================================== */
 
 :root {
-  /* Logo palette — the source of truth for the brand. */
-  --c-brand-yellow: #ffce00;
-  --c-brand-blue: #159bd7;
+  /* Jobzshala colour styles, taken from the prototype. */
+  --c-brand-blue-900: #002235;
+  --c-brand-blue: #00b2ff; /* Jobzshala Blue/400 */
+  --c-brand-yellow: #ffc600; /* Jobzshala Yellow/400 */
+  --c-brand-yellow-200: #ffe2b1;
+  --c-brand-orange: #ffc259; /* Orange/400 */
 
-  /* Brand — yellow CTA + cyan accent on a deep indigo ground. */
+  /* The header's 2px bottom rule runs this gradient. */
+  --brand-rule: linear-gradient(
+    90deg,
+    var(--c-brand-yellow) 0%,
+    var(--c-brand-blue) 34%,
+    var(--c-brand-yellow-200) 68%,
+    var(--c-brand-orange) 100%
+  );
+
+  /* Brand — yellow CTA + blue accent on the deep Blue/900 ground. */
   --c-primary: var(--c-brand-yellow);
-  --c-primary-dark: #e6b800;
-  --c-primary-soft: rgba(255, 206, 0, 0.14);
-  --c-primary-ring: rgba(255, 206, 0, 0.4);
-  --c-on-primary: #0a0e27;
-  --c-accent: #35d6ee;
-  --c-accent-soft: rgba(53, 214, 238, 0.14);
+  --c-primary-dark: #e6b200;
+  --c-primary-soft: rgba(255, 198, 0, 0.14);
+  --c-primary-ring: rgba(255, 198, 0, 0.4);
+  --c-on-primary: var(--c-brand-blue-900);
+  --c-accent: var(--c-brand-blue);
+  --c-accent-soft: rgba(0, 178, 255, 0.14);
   --c-success: #34d399;
   --c-success-soft: rgba(52, 211, 153, 0.14);
 
-  /* Surfaces — dark UI, darkest at the page floor. */
-  --c-bg: #05070f;
-  --c-surface: #0b1024;
-  --c-surface-2: #121936;
-  --c-nav: #0c1033;
+  /* Surfaces — one hue family stepped around Blue/900. */
+  --c-bg: #001725;
+  --c-surface: var(--c-brand-blue-900);
+  --c-surface-2: #013450;
+  --c-nav: var(--c-brand-blue-900);
   --c-white: #ffffff;
 
   /* Text */
   --c-ink: #ffffff;
-  --c-ink-2: #d7dcf0;
-  --c-body: #9aa4c6;
-  --c-muted: #6f7899;
+  --c-ink-2: #d3e3ec;
+  --c-body: #93aebd;
+  --c-muted: #6d8b9d;
 
   /* Lines */
   --c-border: rgba(255, 255, 255, 0.1);
@@ -54,8 +66,8 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
   --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.55);
-  --shadow-brand: 0 10px 26px rgba(255, 206, 0, 0.22);
-  --glow-accent: 0 0 32px rgba(53, 214, 238, 0.22);
+  --shadow-brand: 0 10px 26px rgba(255, 198, 0, 0.22);
+  --glow-accent: 0 0 32px rgba(0, 178, 255, 0.22);
 
   /* Matches the 79px Navigation frame in the prototype. */
   --header-h: 79px;

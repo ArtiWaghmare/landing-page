@@ -9,7 +9,7 @@
   padding: clamp(40px, 5.5vw, 68px) clamp(24px, 5vw, 60px);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
-  background: linear-gradient(140deg, #0a1130 0%, #0d1a45 55%, #08122e 100%);
+  background: linear-gradient(140deg, #002235 0%, #01415f 55%, #001b2b 100%);
   text-align: center;
 }
 
@@ -18,8 +18,8 @@
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(460px circle at 14% 16%, rgba(53, 214, 238, 0.2), transparent 70%),
-    radial-gradient(400px circle at 86% 88%, rgba(245, 197, 24, 0.16), transparent 70%);
+    radial-gradient(460px circle at 14% 16%, rgba(0, 178, 255, 0.2), transparent 70%),
+    radial-gradient(400px circle at 86% 88%, rgba(255, 198, 0, 0.16), transparent 70%);
   pointer-events: none;
 }
 

@@ -3,8 +3,18 @@
   top: 0;
   z-index: 50;
   background: var(--c-nav);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   transition: box-shadow 0.2s ease;
+}
+
+/* 2px bottom rule running the brand gradient. A pseudo-element rather than
+   border-image, which would otherwise fight the sticky positioning. */
+.header::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--brand-rule);
 }
 
 .scrolled {
