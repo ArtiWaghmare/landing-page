@@ -80,41 +80,41 @@
   },
 
   "challenge": {
-    "titleLead": "The Workforce Challenge Across",
+    "titleLead": "The Workforce Challenge",
+    "titleItalic": "Across",
     "titleAccent": "GCC",
-    "subtitle": "Hiring blue-collar talent in the Gulf breaks down long before onboarding. These are the gaps Jobzshala was built to close.",
-    "items": [
-      {
-        "id": "sourcing",
-        "icon": "search",
-        "title": "Fragmented sourcing",
-        "description": "Employers juggle agencies, brokers and spreadsheets across six countries with no single view of supply."
-      },
-      {
-        "id": "verification",
-        "icon": "shield",
-        "title": "Unverified credentials",
-        "description": "Trade certificates, medicals and police clearances arrive late or forged, stalling mobilisation for weeks."
-      },
-      {
-        "id": "compliance",
-        "icon": "check",
-        "title": "Compliance risk",
-        "description": "Visa quotas, labour law and contract terms differ by country, and mistakes carry real regulatory penalties."
-      },
-      {
-        "id": "visibility",
-        "icon": "target",
-        "title": "No deployment visibility",
-        "description": "Once workers are placed, employers lose track of attendance, documentation expiry and redeployment readiness."
-      }
-    ]
+    "panelTitle": "The GCC Doesn't Have a Talent Shortage. It Has a Workforce Infrastructure Challenge.",
+    "panelSubtitle": "Growing businesses need reliable workforce. Candidates need genuine opportunities. Existing recruitment stays fragmented, manual and slow — leading to delayed hiring, rising costs, and dropouts.",
+    "employers": {
+      "title": "Employers Face",
+      "items": [
+        "Quality workforce shortages",
+        "Multiple agencies",
+        "Resume dumping",
+        "Long hiring cycles",
+        "High costs"
+      ]
+    },
+    "candidates": {
+      "title": "Candidates Face",
+      "items": [
+        "Fake job promises",
+        "No transparency",
+        "Poor communication",
+        "No structured process"
+      ]
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "Jobzshala bridges this gap by combining AI, technology and human expertise to create trusted workforce connections across the GCC.",
+      "cta": "Full breakdown on About Us page"
+    }
   },
 
   "solutions": {
     "eyebrow": "Solutions",
-    "titleLead": "One platform, end-to-end workforce",
-    "titleAccent": "operations",
+    "titleLead": "How Jobzshala",
+    "titleAccent": "Works",
     "subtitle": "From first requisition to redeployment, every stage runs on the same verified data.",
     "items": [
       {

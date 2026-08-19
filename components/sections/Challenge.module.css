@@ -1,18 +1,149 @@
-.grid {
+.title {
+  margin-bottom: clamp(24px, 3vw, 36px);
+  font-size: clamp(1.6rem, 3.1vw, 2.25rem);
+  font-weight: 800;
+  color: #fff;
+}
+
+.italic {
+  font-style: italic;
+  font-weight: 500;
+  color: #fff;
+}
+
+.accent {
+  color: var(--c-accent);
+}
+
+/* --- Panel ------------------------------------------------------------ */
+
+.panel {
+  padding: clamp(28px, 4vw, 44px) clamp(24px, 4vw, 48px);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+}
+
+.panelTitle {
+  max-width: 780px;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.panelSubtitle {
+  max-width: 720px;
+  margin-top: 12px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--c-body);
+  text-wrap: pretty;
+}
+
+/* --- Bridge layout ------------------------------------------------------- */
+
+.bridge {
+  position: relative;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: 1fr minmax(240px, 320px) 1fr;
+  align-items: start;
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: clamp(32px, 4vw, 52px);
 }
 
-@media (max-width: 1024px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.bridgeArt {
+  position: absolute;
+  top: 46px;
+  left: 8%;
+  right: 8%;
+  width: 84%;
+  height: auto;
+  opacity: 0.5;
+  pointer-events: none;
 }
 
-@media (max-width: 560px) {
-  .grid {
+.side {
+  position: relative;
+  text-align: center;
+}
+
+.sideTitle {
+  margin-top: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.sideList {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 14px;
+  text-align: start;
+}
+
+.sideList li {
+  position: relative;
+  padding-inline-start: 14px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--c-body);
+}
+
+.sideList li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--c-muted);
+}
+
+.mission {
+  position: relative;
+  z-index: 1;
+  padding: 22px 22px 24px;
+  border-radius: var(--r-md);
+  background: var(--c-primary);
+  text-align: center;
+  box-shadow: var(--shadow-brand);
+}
+
+.missionTitle {
+  margin-top: 12px;
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: var(--c-on-primary);
+}
+
+.missionText {
+  margin-top: 8px;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: rgba(10, 14, 39, 0.82);
+}
+
+.mission a {
+  margin-top: 16px;
+}
+
+/* --- Responsive ----------------------------------------------------------- */
+
+@media (max-width: 860px) {
+  .bridge {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 28px;
+  }
+
+  .bridgeArt {
+    display: none;
+  }
+
+  .mission {
+    order: -1;
   }
 }
