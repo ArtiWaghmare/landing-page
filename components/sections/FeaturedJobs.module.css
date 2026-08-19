@@ -1,0 +1,47 @@
+.head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.head > header {
+  margin-bottom: clamp(28px, 3.5vw, 44px);
+}
+
+.headCta {
+  flex-shrink: 0;
+  margin-bottom: clamp(34px, 4vw, 52px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mobileCta {
+  display: none;
+  margin-top: 28px;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .headCta {
+    display: none;
+  }
+  .mobileCta {
+    display: block;
+  }
+}
+
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
