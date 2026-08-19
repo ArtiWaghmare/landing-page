@@ -12,19 +12,23 @@ export default function Vision({ content }) {
           {title}
         </h2>
 
-        <div className={styles.panel}>
-          <div className={styles.copy}>
-            {paragraphs.map((p) => (
-              <p key={p}>{p}</p>
+        <div className={styles.visionWrap}>
+          <div className={styles.panel}>
+            {paragraphs.map((p, i) => (
+              <p key={p} className={i === 0 ? styles.lead : undefined}>
+                {p}
+              </p>
             ))}
           </div>
 
-          <div className={styles.photo}>
+          {/* Overlaps the panel's top-right corner rather than sitting
+              beside it — decorative, so aria-hidden with an empty alt. */}
+          <div className={styles.photo} aria-hidden="true">
             <Image
               src="/images/professional-woman-pointing.jpg"
               alt=""
               fill
-              sizes="(max-width: 780px) 0px, 340px"
+              sizes="(max-width: 780px) 0px, 420px"
               className={styles.photoImg}
             />
           </div>

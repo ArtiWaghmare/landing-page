@@ -7,34 +7,49 @@
 
 /* --- Vision panel + overlapping photo -------------------------------------- */
 
-.panel {
+/* Extra top padding gives the photo room to overlap the panel's top edge
+   without colliding with the section heading above it. */
+.visionWrap {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
-  align-items: center;
-  gap: 20px;
+  padding-top: clamp(28px, 4vw, 44px);
   margin-bottom: clamp(40px, 5vw, 64px);
 }
 
-.copy {
+.panel {
   padding: clamp(24px, 3.5vw, 40px);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   background: var(--c-surface);
 }
 
-.copy p {
+.panel p {
+  max-width: 640px;
   font-size: 0.8125rem;
   line-height: 1.8;
   color: var(--c-body);
 }
 
-.copy p + p {
+.panel p + p {
   margin-top: 14px;
 }
 
+/* .panel .lead (two classes) outranks .panel p (class + type) without
+   needing !important. */
+.panel .lead {
+  max-width: 560px;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #fff;
+}
+
+/* Floats over the panel's top-right corner rather than sitting beside it. */
 .photo {
-  position: relative;
+  position: absolute;
+  top: 0;
+  inset-inline-end: clamp(16px, 4vw, 48px);
+  z-index: 1;
+  width: clamp(260px, 32vw, 420px);
   aspect-ratio: 4 / 3;
   border-radius: var(--r-lg);
   overflow: hidden;
@@ -122,12 +137,23 @@
 /* --- Responsive ----------------------------------------------------------- */
 
 @media (max-width: 780px) {
-  .panel {
-    grid-template-columns: 1fr;
+  /* No room to overlap at this width: the photo drops into normal flow,
+     stacked above the panel, full width. */
+  .visionWrap {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 0;
   }
 
   .photo {
+    position: static;
+    width: 100%;
     aspect-ratio: 16 / 9;
+  }
+
+  .panel p {
+    max-width: 100%;
   }
 }
 
