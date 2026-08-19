@@ -115,7 +115,7 @@ Production build: **~125 kB First Load JS**, page statically prerendered.
 - **Zero UI dependencies.** Only `next`, `react`, `react-dom`. No component library, no icon package, no animation library, no CSS framework.
 - **CSS Modules, co-located per component.** Only the CSS used by rendered components ships; there is no global utility sheet to purge.
 - **Icons are inline SVG** rather than an icon font or package — no extra request, no unused glyphs.
-- **The hero image is the only raster asset.** It runs through `next/image` with `priority` (it is the LCP element, so it must not be lazy-loaded), `sizes="100vw"` and `quality={82}`, so Next serves AVIF/WebP at the width the viewport actually needs instead of the full-resolution original.
+- **Two raster assets, both optimised.** The hero was supplied as a 2,251 KB PNG and re-encoded to WebP at **167 KB — a 93% saving** before it ever reaches the build. It runs through `next/image` with `priority` (it is the LCP element, so it must not be lazy-loaded), `sizes="100vw"` and `quality={82}`, so Next then serves AVIF/WebP at the width the viewport actually needs. The logo is alpha-keyed and palette-quantised to 11 KB. `public/` totals **176 KB**.
 - **The rest of the hero scene is CSS** — gradient sky, SVG skyline silhouette and lightning as inline data URIs, all zero-request.
 - **Self-hosted font.** `next/font` inlines and preloads a single Inter woff2 (latin subset) at build time with `display: swap` — no third-party request, no FOIT.
 - **`removeConsole`** strips console output from the production bundle.
@@ -146,9 +146,7 @@ Grids reflow rather than shrink: the stat bar goes 5 → 3 → 2 columns, soluti
 Where the prototype left something open, I made a call and noted it here:
 
 1. **Sections below the fold are placeholder content.** The prototype was available to me only down to the "Workforce Challenge Across GCC" heading. The Challenge, Solutions, Features, Testimonials and CTA sections are written to fit the product but are **not** transcribed from the design. They live entirely in the content files, so replacing them requires no code change.
-2. **The hero artwork is referenced but not committed.** `Hero.jsx` points at `/hero-workforce.png`. Drop the export from Figma at that path and it appears; until then the CSS gradient scene shows through as a fallback. Nothing breaks in its absence.
-3. **The logo is reconstructed in CSS, not the original asset.** In the prototype it is a 183×37 raster (`Jobzshala (1).png`). Exporting that at 3x and swapping it into `Logo.jsx` would be closer to the source.
-4. **Exact colour and spacing values are approximated** from the prototype rather than read off the Figma inspector. They are centralised as custom properties in `globals.css`, so correcting them is a token edit, not a component rewrite.
+2. **Colours come from the prototype's own styles.** Blue/900 `#002235`, Blue/400 `#00b2ff`, Yellow/400 `#ffc600`, Yellow/200 `#ffe2b1` and Orange/400 `#ffc259` are defined as tokens in `globals.css`. Spacing is still eyeballed rather than read off the inspector, but it is centralised the same way.
 5. **Forms are presentational.** The newsletter form has no backend and calls `preventDefault()`.
 6. **Single page, anchor navigation.** Nav links and CTAs scroll to sections rather than routing elsewhere, since only the landing page is in scope. *For Employers* carries a caret in the design implying a mega-menu; the caret is rendered but the menu is not built.
 7. **Hindi over Arabic.** The brief asked for a language the author is comfortable with, so Hindi. For a GCC product Arabic would be the natural choice, and the CSS uses logical properties throughout (`inset-inline-start`, `margin-inline`, `border-inline-start`) so an RTL locale would largely work already.

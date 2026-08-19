@@ -4,7 +4,7 @@ import Button from '@/components/ui/Button';
 import styles from './Hero.module.css';
 
 /** Flattened hero scene: skyline, GCC lightning map, water and workforce. */
-const HERO_IMAGE = '/hero-workforce.png';
+const HERO_IMAGE = '/hero-workforce.webp';
 
 export default function Hero({ content }) {
   const { badge, titleLead, titleItalic, titleAccent, subtitle, ctaPrimary, ctaSecondary, chips } = content;

@@ -4,37 +4,9 @@
   align-items: flex-start;
 }
 
-.lockup {
-  display: inline-flex;
-  align-items: center;
-  font-size: 1.4rem;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.035em;
-}
-
-/* "j" + pin + "bz" */
-.blue {
-  display: inline-flex;
-  align-items: center;
-  color: var(--c-brand-blue);
-}
-
-/* Sized in em so the mark tracks the wordmark at every breakpoint. */
-.pin {
-  width: 0.62em;
-  height: 0.82em;
-  margin-inline: -0.02em;
-  transform: translateY(0.02em);
-}
-
-/* "shala" reversed out of the yellow slab. */
-.slab {
-  margin-inline-start: 0.08em;
-  padding: 0.1em 0.2em 0.14em 0.14em;
-  border-start-end-radius: 0.62em;
-  background: var(--c-brand-yellow);
-  color: #fff;
+.mark {
+  width: 185px;
+  height: auto;
 }
 
 .tagline {
@@ -46,9 +18,9 @@
   white-space: nowrap;
 }
 
-@media (max-width: 420px) {
-  .lockup {
-    font-size: 1.18rem;
+@media (max-width: 480px) {
+  .mark {
+    width: 148px;
   }
   .tagline {
     display: none;
