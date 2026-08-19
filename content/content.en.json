@@ -55,12 +55,12 @@
     ],
     "countriesLabel": "Across",
     "countries": [
-      { "id": "ae", "name": "UAE", "flag": "🇦🇪" },
-      { "id": "sa", "name": "Saudi Arabia", "flag": "🇸🇦" },
-      { "id": "qa", "name": "Qatar", "flag": "🇶🇦" },
-      { "id": "om", "name": "Oman", "flag": "🇴🇲" },
-      { "id": "kw", "name": "Kuwait", "flag": "🇰🇼" },
-      { "id": "bh", "name": "Bahrain", "flag": "🇧🇭" }
+      { "id": "ae", "name": "UAE" },
+      { "id": "sa", "name": "Saudi Arabia" },
+      { "id": "qa", "name": "Qatar" },
+      { "id": "om", "name": "Oman" },
+      { "id": "kw", "name": "Kuwait" },
+      { "id": "bh", "name": "Bahrain" }
     ],
     "stats": [
       { "id": "profiles", "value": "50,000", "label": "Workforce Profiles" },

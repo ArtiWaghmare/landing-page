@@ -55,12 +55,12 @@
     ],
     "countriesLabel": "इन देशों में",
     "countries": [
-      { "id": "ae", "name": "यूएई", "flag": "🇦🇪" },
-      { "id": "sa", "name": "सऊदी अरब", "flag": "🇸🇦" },
-      { "id": "qa", "name": "क़तर", "flag": "🇶🇦" },
-      { "id": "om", "name": "ओमान", "flag": "🇴🇲" },
-      { "id": "kw", "name": "कुवैत", "flag": "🇰🇼" },
-      { "id": "bh", "name": "बहरीन", "flag": "🇧🇭" }
+      { "id": "ae", "name": "यूएई" },
+      { "id": "sa", "name": "सऊदी अरब" },
+      { "id": "qa", "name": "क़तर" },
+      { "id": "om", "name": "ओमान" },
+      { "id": "kw", "name": "कुवैत" },
+      { "id": "bh", "name": "बहरीन" }
     ],
     "stats": [
       { "id": "profiles", "value": "50,000", "label": "वर्कफ़ोर्स प्रोफ़ाइल" },

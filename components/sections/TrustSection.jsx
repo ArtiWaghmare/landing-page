@@ -1,4 +1,5 @@
 import Icon from '@/components/ui/Icon';
+import Flag from '@/components/ui/Flag';
 import styles from './TrustSection.module.css';
 
 export default function TrustSection({ content }) {
@@ -24,9 +25,7 @@ export default function TrustSection({ content }) {
             <ul className={styles.countries}>
               {content.countries.map((country) => (
                 <li key={country.id} className={styles.country}>
-                  <span className={styles.flag} aria-hidden="true">
-                    {country.flag}
-                  </span>
+                  <Flag code={country.id} size={18} className={styles.flag} />
                   {country.name}
                 </li>
               ))}
