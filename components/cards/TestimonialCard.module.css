@@ -3,31 +3,30 @@
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding: 30px 26px;
-  background: var(--c-white);
+  padding: 26px 24px;
+  background: var(--c-bg);
   border: 1px solid var(--c-border);
-  border-radius: var(--r-lg);
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--r-md);
 }
 
 .mark {
   position: absolute;
-  inset-block-start: 22px;
-  inset-inline-end: 22px;
-  color: var(--c-primary-soft);
+  inset-block-start: 20px;
+  inset-inline-end: 20px;
+  color: rgba(255, 255, 255, 0.07);
 }
 
 .stars {
   display: flex;
   gap: 3px;
-  margin-bottom: 16px;
-  color: #f5a623;
+  margin-bottom: 15px;
+  color: var(--c-primary);
 }
 
 .quote {
   flex: 1;
-  font-size: 0.9375rem;
-  line-height: 1.72;
+  font-size: 0.8125rem;
+  line-height: 1.78;
   color: var(--c-ink-2);
   text-wrap: pretty;
 }
@@ -35,9 +34,9 @@
 .author {
   display: flex;
   align-items: center;
-  gap: 13px;
-  margin-top: 24px;
-  padding-top: 20px;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 18px;
   border-top: 1px solid var(--c-border);
 }
 
@@ -45,25 +44,26 @@
   display: grid;
   place-items: center;
   flex-shrink: 0;
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  background: var(--c-primary-soft);
-  color: var(--c-primary-dark);
-  font-size: 0.875rem;
+  background: var(--c-accent-soft);
+  border: 1px solid var(--c-border);
+  color: var(--c-accent);
+  font-size: 0.8125rem;
   font-weight: 700;
 }
 
 .name {
   display: block;
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 700;
-  color: var(--c-ink);
+  color: #fff;
 }
 
 .role {
   display: block;
   margin-top: 2px;
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   color: var(--c-muted);
 }

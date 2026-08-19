@@ -4,27 +4,15 @@
   gap: 18px;
 }
 
-.footer {
-  display: flex;
-  justify-content: center;
-  margin-top: 40px;
-}
-
 @media (max-width: 1024px) {
   .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 760px) {
-  .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 560px) {
   .grid {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 }

@@ -4,10 +4,9 @@ import { useLanguage } from '@/context/LanguageProvider';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/sections/Hero';
-import LogoStrip from '@/components/sections/LogoStrip';
-import Categories from '@/components/sections/Categories';
-import FeaturedJobs from '@/components/sections/FeaturedJobs';
-import HowItWorks from '@/components/sections/HowItWorks';
+import TrustSection from '@/components/sections/TrustSection';
+import Challenge from '@/components/sections/Challenge';
+import Solutions from '@/components/sections/Solutions';
 import Features from '@/components/sections/Features';
 import Testimonials from '@/components/sections/Testimonials';
 import CtaBanner from '@/components/sections/CtaBanner';
@@ -30,10 +29,9 @@ export default function LandingPage() {
 
       <main id="main">
         <Hero content={content.hero} />
-        <LogoStrip content={content.logos} />
-        <Categories content={content.categories} />
-        <FeaturedJobs content={content.jobs} />
-        <HowItWorks content={content.howItWorks} />
+        <TrustSection content={content.trust} />
+        <Challenge content={content.challenge} />
+        <Solutions content={content.solutions} />
         <Features content={content.features} />
         <Testimonials content={content.testimonials} />
         <CtaBanner content={content.cta} />

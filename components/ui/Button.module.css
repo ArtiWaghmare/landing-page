@@ -20,7 +20,7 @@
 
 .primary {
   background: var(--c-primary);
-  color: #fff;
+  color: var(--c-on-primary);
   box-shadow: var(--shadow-brand);
 }
 
@@ -28,16 +28,16 @@
   background: var(--c-primary-dark);
 }
 
+/* Outlined on dark — the hero's secondary action. */
 .secondary {
-  background: var(--c-white);
-  color: var(--c-ink);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
   border-color: var(--c-border-strong);
-  box-shadow: var(--shadow-sm);
 }
 
 .secondary:hover {
-  border-color: var(--c-primary);
-  color: var(--c-primary);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.42);
 }
 
 .ghost {
@@ -46,38 +46,27 @@
 }
 
 .ghost:hover {
-  background: var(--c-surface-2);
-  color: var(--c-primary);
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
 }
 
 .soft {
   background: var(--c-primary-soft);
-  color: var(--c-primary-dark);
+  color: var(--c-primary);
 }
 
 .soft:hover {
-  background: #dfe5ff;
+  background: rgba(245, 197, 24, 0.24);
 }
 
-/* Sits on the dark CTA band. */
-.inverse {
-  background: #fff;
-  color: var(--c-primary-dark);
+.accent {
+  background: var(--c-accent);
+  color: var(--c-on-primary);
+  box-shadow: var(--glow-accent);
 }
 
-.inverse:hover {
-  background: #f0f3ff;
-}
-
-.inverseOutline {
-  background: transparent;
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.45);
-}
-
-.inverseOutline:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.8);
+.accent:hover {
+  filter: brightness(1.08);
 }
 
 /* --- Sizes ---------------------------------------------------------------- */

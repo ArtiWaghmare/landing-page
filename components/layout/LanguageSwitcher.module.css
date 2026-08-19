@@ -6,23 +6,24 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 12px;
+  padding: 7px 12px;
   border: 1px solid var(--c-border-strong);
-  border-radius: var(--r-pill);
-  background: var(--c-white);
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.04);
   color: var(--c-ink-2);
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  transition: border-color 0.18s ease, color 0.18s ease;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
 }
 
 .trigger:hover {
+  background: rgba(255, 255, 255, 0.1);
   border-color: var(--c-primary);
-  color: var(--c-primary);
+  color: #fff;
 }
 
 .current {
-  min-width: 20px;
+  min-width: 18px;
 }
 
 .chev,
@@ -41,7 +42,7 @@
   z-index: 60;
   min-width: 160px;
   padding: 6px;
-  background: var(--c-white);
+  background: var(--c-surface-2);
   border: 1px solid var(--c-border);
   border-radius: var(--r-md);
   box-shadow: var(--shadow-lg);
@@ -62,7 +63,8 @@
 }
 
 .option:hover {
-  background: var(--c-surface);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
 }
 
 .optionActive {

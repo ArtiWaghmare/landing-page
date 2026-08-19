@@ -11,7 +11,7 @@ export default function Footer({ content }) {
       <div className="container">
         <div className={styles.top}>
           <div className={styles.brandCol}>
-            <Logo label={content.brand} tone="light" />
+            <Logo label={content.brand} showTagline={false} />
             <p className={styles.description}>{content.description}</p>
 
             <ul className={styles.social} aria-label={content.socialLabel}>

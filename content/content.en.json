@@ -1,298 +1,256 @@
 {
   "meta": {
-    "title": "Jobzshala — Find Your Dream Job",
-    "description": "Jobzshala connects ambitious professionals with India's fastest-growing companies. Search thousands of verified openings and apply in one click.",
+    "title": "Jobzshala — The AI-Native Workforce Infrastructure Platform for the GCC",
+    "description": "Helping GCC employers source, verify, hire, deploy and manage trusted blue-collar workforce across the region — powered by AI recruiter expertise and end-to-end workforce operations.",
     "localeName": "English",
     "localeShort": "EN"
   },
 
   "nav": {
-    "brand": "Jobzshala",
+    "brand": "jobzshala",
+    "tagline": "Building Careers, Powering Growth",
     "skipToContent": "Skip to main content",
     "menuLabel": "Main navigation",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "languageLabel": "Change language",
     "links": [
-      { "id": "jobs", "label": "Find Jobs", "href": "#jobs" },
-      { "id": "categories", "label": "Categories", "href": "#categories" },
-      { "id": "how", "label": "How It Works", "href": "#how-it-works" },
-      { "id": "testimonials", "label": "Success Stories", "href": "#testimonials" }
+      { "id": "employers", "label": "For Employers", "href": "#solutions", "hasMenu": true },
+      { "id": "candidates", "label": "For Candidates", "href": "#candidates", "hasMenu": false },
+      { "id": "solutions", "label": "Solutions", "href": "#solutions", "hasMenu": false },
+      { "id": "about", "label": "About Us", "href": "#about", "hasMenu": false },
+      { "id": "resources", "label": "Resources", "href": "#resources", "hasMenu": false }
     ],
-    "login": "Log In",
-    "signup": "Sign Up Free"
+    "cta": "Request Workforce"
   },
 
   "hero": {
-    "badge": "Over 12,000 new jobs added this week",
-    "titleLead": "Find the job that",
-    "titleHighlight": "moves your career",
-    "titleTrail": "forward",
-    "subtitle": "Search verified openings from 8,000+ hiring companies. Build a profile once, apply everywhere, and track every application in one place.",
-    "search": {
-      "keywordLabel": "Job title or keyword",
-      "keywordPlaceholder": "e.g. Frontend Developer",
-      "locationLabel": "Location",
-      "locationPlaceholder": "e.g. Bengaluru",
-      "submit": "Search Jobs"
-    },
-    "popularLabel": "Trending:",
-    "popular": ["Remote", "Fresher", "React Developer", "Data Analyst"],
-    "stats": [
-      { "id": "jobs", "value": "45K+", "label": "Live job openings" },
-      { "id": "companies", "value": "8,200", "label": "Hiring companies" },
-      { "id": "hired", "value": "1.2M", "label": "Candidates hired" },
-      { "id": "rating", "value": "4.8/5", "label": "Average rating" }
+    "badge": "AI-Native · Workforce Infrastructure · GCC Hiring",
+    "titleLead": "The AI-Native Workforce Infrastructure Platform",
+    "titleItalic": "for the",
+    "titleAccent": "GCC",
+    "subtitle": "Helping GCC employers source, verify, hire, deploy and manage trusted blue-collar workforce across the region — powered by AI recruiter expertise and end-to-end workforce operations.",
+    "ctaPrimary": "Request Workforce",
+    "ctaSecondary": "Create GCC Workforce Profile",
+    "chips": [
+      { "id": "matching", "label": "AI-Powered Matching" },
+      { "id": "verified", "label": "Verified Workforce" },
+      { "id": "deployment", "label": "End-to-End Deployment" },
+      { "id": "visibility", "label": "Real-Time Visibility" }
     ],
-    "card": {
-      "title": "Senior Product Designer",
-      "company": "Northwind Labs",
-      "meta": "Remote · Full-time",
-      "salary": "₹18–26 LPA",
-      "match": "94% profile match",
-      "applied": "Application sent"
-    }
+    "imageAlt": "Blue-collar and professional workers deployed across the GCC"
   },
 
-  "logos": {
-    "title": "Trusted by teams hiring at scale",
-    "companies": ["Northwind", "Vertexa", "Lumora", "Finpeak", "Zentro", "Aurelia"]
-  },
-
-  "categories": {
-    "title": "Explore roles by category",
-    "subtitle": "Pick a field and see what's open right now. Every listing is verified before it goes live.",
-    "viewAll": "Browse all categories",
-    "openingsSuffix": "openings",
-    "items": [
-      { "id": "engineering", "icon": "code", "name": "Software & Engineering", "count": "12,480" },
-      { "id": "design", "icon": "pen", "name": "Design & Creative", "count": "3,210" },
-      { "id": "marketing", "icon": "megaphone", "name": "Marketing & Growth", "count": "5,640" },
-      { "id": "sales", "icon": "chart", "name": "Sales & Business", "count": "7,905" },
-      { "id": "finance", "icon": "wallet", "name": "Finance & Accounting", "count": "4,120" },
-      { "id": "hr", "icon": "users", "name": "Human Resources", "count": "2,380" },
-      { "id": "support", "icon": "headset", "name": "Customer Support", "count": "6,015" },
-      { "id": "healthcare", "icon": "heart", "name": "Healthcare & Life Sciences", "count": "3,760" }
+  "trust": {
+    "title": "Trusted by leading employers across the GCC",
+    "industriesLabel": "Trusted workforce solutions for",
+    "industries": [
+      "Retail",
+      "Hospitality",
+      "Construction",
+      "Oil & Gas",
+      "Logistics",
+      "Facility Management",
+      "FMCG",
+      "Healthcare"
+    ],
+    "countriesLabel": "Across",
+    "countries": [
+      { "id": "ae", "name": "UAE", "flag": "🇦🇪" },
+      { "id": "sa", "name": "Saudi Arabia", "flag": "🇸🇦" },
+      { "id": "qa", "name": "Qatar", "flag": "🇶🇦" },
+      { "id": "om", "name": "Oman", "flag": "🇴🇲" },
+      { "id": "kw", "name": "Kuwait", "flag": "🇰🇼" },
+      { "id": "bh", "name": "Bahrain", "flag": "🇧🇭" }
+    ],
+    "stats": [
+      { "id": "profiles", "value": "50,000", "label": "Workforce Profiles" },
+      { "id": "verified", "value": "10,000+", "label": "Verified Candidate" },
+      { "id": "requirements", "value": "500+", "label": "Enterprise Hiring Requirements" },
+      { "id": "countries", "value": "6", "label": "GCC Countries" },
+      { "id": "success", "value": "98%", "label": "Deployment Success Rate" }
+    ],
+    "compliance": [
+      "Secure",
+      "Compliant",
+      "ISO 27001 Certified",
+      "GDPR Compliant",
+      "100% Legal & Compliant",
+      "Secure Data Protection"
     ]
   },
 
-  "jobs": {
-    "title": "Featured openings",
-    "subtitle": "Handpicked roles from companies actively interviewing this week.",
-    "viewAll": "View all jobs",
-    "apply": "Apply Now",
-    "saveLabel": "Save this job",
-    "postedPrefix": "Posted",
+  "challenge": {
+    "titleLead": "The Workforce Challenge Across",
+    "titleAccent": "GCC",
+    "subtitle": "Hiring blue-collar talent in the Gulf breaks down long before onboarding. These are the gaps Jobzshala was built to close.",
     "items": [
       {
-        "id": "frontend-northwind",
-        "role": "Senior Frontend Developer",
-        "company": "Northwind Labs",
-        "logoText": "N",
-        "location": "Bengaluru, India",
-        "type": "Full-time",
-        "salary": "₹24–34 LPA",
-        "posted": "2 days ago",
-        "tags": ["React", "TypeScript", "Next.js"],
-        "featured": true,
-        "featuredLabel": "Urgently hiring"
+        "id": "sourcing",
+        "icon": "search",
+        "title": "Fragmented sourcing",
+        "description": "Employers juggle agencies, brokers and spreadsheets across six countries with no single view of supply."
       },
       {
-        "id": "product-designer-vertexa",
-        "role": "Product Designer",
-        "company": "Vertexa",
-        "logoText": "V",
-        "location": "Remote",
-        "type": "Full-time",
-        "salary": "₹18–26 LPA",
-        "posted": "4 days ago",
-        "tags": ["Figma", "Design Systems", "Research"],
-        "featured": false,
-        "featuredLabel": ""
+        "id": "verification",
+        "icon": "shield",
+        "title": "Unverified credentials",
+        "description": "Trade certificates, medicals and police clearances arrive late or forged, stalling mobilisation for weeks."
       },
       {
-        "id": "data-analyst-lumora",
-        "role": "Data Analyst",
-        "company": "Lumora",
-        "logoText": "L",
-        "location": "Pune, India",
-        "type": "Hybrid",
-        "salary": "₹12–18 LPA",
-        "posted": "1 day ago",
-        "tags": ["SQL", "Python", "Power BI"],
-        "featured": true,
-        "featuredLabel": "New"
+        "id": "compliance",
+        "icon": "check",
+        "title": "Compliance risk",
+        "description": "Visa quotas, labour law and contract terms differ by country, and mistakes carry real regulatory penalties."
       },
       {
-        "id": "backend-finpeak",
-        "role": "Backend Engineer",
-        "company": "Finpeak",
-        "logoText": "F",
-        "location": "Hyderabad, India",
-        "type": "Full-time",
-        "salary": "₹20–30 LPA",
-        "posted": "6 days ago",
-        "tags": ["Node.js", "PostgreSQL", "AWS"],
-        "featured": false,
-        "featuredLabel": ""
-      },
-      {
-        "id": "growth-zentro",
-        "role": "Growth Marketing Manager",
-        "company": "Zentro",
-        "logoText": "Z",
-        "location": "Mumbai, India",
-        "type": "Full-time",
-        "salary": "₹15–22 LPA",
-        "posted": "3 days ago",
-        "tags": ["SEO", "Paid Ads", "Analytics"],
-        "featured": false,
-        "featuredLabel": ""
-      },
-      {
-        "id": "hr-aurelia",
-        "role": "HR Business Partner",
-        "company": "Aurelia",
-        "logoText": "A",
-        "location": "Delhi NCR, India",
-        "type": "Full-time",
-        "salary": "₹14–20 LPA",
-        "posted": "5 days ago",
-        "tags": ["Talent", "Culture", "Policy"],
-        "featured": false,
-        "featuredLabel": ""
+        "id": "visibility",
+        "icon": "target",
+        "title": "No deployment visibility",
+        "description": "Once workers are placed, employers lose track of attendance, documentation expiry and redeployment readiness."
       }
     ]
   },
 
-  "howItWorks": {
-    "eyebrow": "How it works",
-    "title": "Three steps to your next offer",
-    "subtitle": "No endless forms. Set up once and let the right roles come to you.",
-    "steps": [
+  "solutions": {
+    "eyebrow": "Solutions",
+    "titleLead": "One platform, end-to-end workforce",
+    "titleAccent": "operations",
+    "subtitle": "From first requisition to redeployment, every stage runs on the same verified data.",
+    "items": [
       {
-        "id": "profile",
+        "id": "source",
         "number": "01",
-        "icon": "user",
-        "title": "Build your profile",
-        "description": "Upload your résumé and we'll fill in the details automatically. It takes about four minutes."
+        "icon": "users",
+        "title": "Source",
+        "description": "AI matching against 50,000 verified workforce profiles, filtered by trade, country and mobilisation date."
       },
       {
-        "id": "match",
+        "id": "verify",
         "number": "02",
-        "icon": "target",
-        "title": "Get matched",
-        "description": "Our matching engine ranks openings against your skills, salary range, and preferred location."
+        "icon": "shield",
+        "title": "Verify",
+        "description": "Automated checks on identity, trade certification, medical fitness and police clearance before shortlisting."
       },
       {
-        "id": "apply",
+        "id": "deploy",
         "number": "03",
         "icon": "send",
-        "title": "Apply and track",
-        "description": "Apply in one click and follow every application from screening through to the final offer."
+        "title": "Deploy",
+        "description": "Visa processing, travel and onboarding handled end-to-end, with mobilisation tracked against your timeline."
+      },
+      {
+        "id": "manage",
+        "number": "04",
+        "icon": "chart",
+        "title": "Manage",
+        "description": "Live attendance, document expiry alerts and redeployment readiness in a single operations dashboard."
       }
     ]
   },
 
   "features": {
     "eyebrow": "Why Jobzshala",
-    "title": "Built for people who take their careers seriously",
-    "subtitle": "The tools you actually need, without the noise of a typical job board.",
+    "titleLead": "Built for the way the Gulf actually",
+    "titleAccent": "hires",
+    "subtitle": "Enterprise workforce infrastructure, not a job board with a Gulf filter.",
     "items": [
+      {
+        "id": "ai",
+        "icon": "sparkle",
+        "title": "AI recruiter expertise",
+        "description": "Requirements are matched on trade competency and deployment history, not keyword overlap."
+      },
       {
         "id": "verified",
         "icon": "shield",
-        "title": "Verified employers only",
-        "description": "Every company is checked before posting, so you never waste time on a listing that goes nowhere."
+        "title": "Verified workforce only",
+        "description": "Every profile clears identity, certification and medical checks before it reaches your shortlist."
       },
       {
-        "id": "alerts",
-        "icon": "bell",
-        "title": "Instant job alerts",
-        "description": "Get notified the moment a role matching your profile goes live — usually within minutes."
+        "id": "coverage",
+        "icon": "globe",
+        "title": "Six-country coverage",
+        "description": "One contract and one compliance model across the UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain."
       },
       {
-        "id": "salary",
-        "icon": "wallet",
-        "title": "Transparent salaries",
-        "description": "Real pay bands on every listing, benchmarked against what companies actually offer in your city."
-      },
-      {
-        "id": "resume",
-        "icon": "sparkle",
-        "title": "Free résumé review",
-        "description": "Detailed feedback on formatting, keywords, and impact from recruiters who hire in your field."
+        "id": "visibility",
+        "icon": "chart",
+        "title": "Real-time visibility",
+        "description": "Track requisitions, mobilisation and on-site attendance without chasing an agency for updates."
       }
     ]
   },
 
   "testimonials": {
-    "eyebrow": "Success stories",
-    "title": "People who found their fit",
-    "subtitle": "A few of the 1.2 million candidates hired through Jobzshala.",
+    "eyebrow": "Client outcomes",
+    "titleLead": "What enterprise employers",
+    "titleAccent": "report",
+    "subtitle": "Results from workforce teams operating at scale across the region.",
     "items": [
       {
-        "id": "ananya",
-        "quote": "I had been applying for four months with nothing to show for it. Jobzshala's résumé review pointed out what was wrong in a single afternoon, and I signed an offer three weeks later.",
-        "name": "Ananya Iyer",
-        "role": "Frontend Developer at Northwind Labs",
-        "initials": "AI"
+        "id": "contracting",
+        "quote": "We mobilised 400 workers across three Emirates in six weeks. Previously that took two agencies and most of a quarter, and we still had documentation gaps at handover.",
+        "name": "Khalid Al-Mansouri",
+        "role": "Head of Workforce, Gulf Contracting Group",
+        "initials": "KM"
       },
       {
-        "id": "rohit",
-        "quote": "The salary bands were the difference. I walked into negotiation knowing the range for my role in Pune and came out with 30% more than I would have asked for.",
-        "name": "Rohit Deshmukh",
-        "role": "Data Analyst at Lumora",
-        "initials": "RD"
+        "id": "hospitality",
+        "quote": "The verification layer is what sold us. Every candidate arrived with medicals and trade certificates already cleared, so onboarding stopped being a bottleneck.",
+        "name": "Reem Al-Sabah",
+        "role": "Director of HR, Riyadh Hospitality Holdings",
+        "initials": "RS"
       },
       {
-        "id": "meera",
-        "quote": "Alerts actually work here. I got a notification for a role that matched my profile, applied on my phone during lunch, and had a screening call the same evening.",
-        "name": "Meera Nair",
-        "role": "Product Designer at Vertexa",
-        "initials": "MN"
+        "id": "logistics",
+        "quote": "Document expiry alerts alone justified the platform. We went from reactive compliance scrambles to knowing ninety days ahead of every renewal.",
+        "name": "Imran Haque",
+        "role": "Operations Lead, Doha Logistics Partners",
+        "initials": "IH"
       }
     ]
   },
 
   "cta": {
-    "title": "Your next role is already posted",
-    "subtitle": "Join 1.2 million professionals who stopped scrolling job boards and started getting matched. Free forever for candidates.",
-    "primary": "Create Free Account",
-    "secondary": "Post a Job",
-    "note": "No credit card required · Takes under 4 minutes"
+    "titleLead": "Build your GCC workforce on verified",
+    "titleAccent": "infrastructure",
+    "subtitle": "Tell us the trades, volumes and mobilisation dates. We will come back with a costed, compliant workforce plan.",
+    "primary": "Request Workforce",
+    "secondary": "Create GCC Workforce Profile",
+    "note": "Enterprise onboarding · Typical response within one business day"
   },
 
   "footer": {
-    "brand": "Jobzshala",
-    "description": "Connecting ambitious professionals with companies worth working for, across every major city in India.",
+    "brand": "jobzshala",
+    "description": "AI-native workforce infrastructure for the Gulf — sourcing, verifying, deploying and managing trusted blue-collar talent across six GCC countries.",
     "newsletter": {
-      "title": "Job alerts in your inbox",
-      "description": "One weekly email with roles matched to your profile. No spam.",
-      "placeholder": "you@example.com",
-      "emailLabel": "Email address",
+      "title": "GCC workforce briefing",
+      "description": "Monthly analysis on Gulf labour supply, visa policy and mobilisation costs. No spam.",
+      "placeholder": "you@company.com",
+      "emailLabel": "Work email address",
       "submit": "Subscribe"
     },
     "columns": [
       {
-        "id": "candidates",
-        "title": "For Candidates",
-        "links": ["Browse Jobs", "Career Advice", "Résumé Builder", "Salary Guide"]
-      },
-      {
         "id": "employers",
         "title": "For Employers",
-        "links": ["Post a Job", "Search Résumés", "Pricing", "Hiring Solutions"]
+        "links": ["Request Workforce", "Solutions", "Compliance", "Pricing"]
+      },
+      {
+        "id": "candidates",
+        "title": "For Candidates",
+        "links": ["Create Profile", "Verification", "Deployment Support", "FAQs"]
       },
       {
         "id": "company",
         "title": "Company",
-        "links": ["About Us", "Careers", "Press", "Contact"]
+        "links": ["About Us", "Careers", "Newsroom", "Contact"]
       },
       {
         "id": "legal",
         "title": "Legal",
-        "links": ["Privacy Policy", "Terms of Service", "Cookie Policy", "Trust & Safety"]
+        "links": ["Privacy Policy", "Terms of Service", "Data Protection", "Trust & Safety"]
       }
     ],
     "socialLabel": "Follow Jobzshala",

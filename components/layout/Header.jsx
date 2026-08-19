@@ -30,24 +30,23 @@ export default function Header({ content }) {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.bar}`}>
         <a href="#top" className={styles.brand} aria-label={content.brand}>
-          <Logo label={content.brand} />
+          <Logo label={content.brand} tagline={content.tagline} />
         </a>
 
         <nav className={styles.nav} aria-label={content.menuLabel}>
           {content.links.map((link) => (
             <a key={link.id} href={link.href} className={styles.link}>
               {link.label}
+              {link.hasMenu ? <Icon name="chevronDown" size={14} /> : null}
             </a>
           ))}
         </nav>
 
         <div className={styles.actions}>
           <LanguageSwitcher label={content.languageLabel} />
-          <Button href="#login" variant="ghost" size="sm" className={styles.login}>
-            {content.login}
-          </Button>
-          <Button href="#signup" variant="primary" size="sm">
-            {content.signup}
+          <Button href="#request" variant="primary" size="sm">
+            {content.cta}
+            <Icon name="arrowRight" size={16} />
           </Button>
         </div>
 
@@ -75,11 +74,9 @@ export default function Header({ content }) {
 
         <div className={styles.sheetActions}>
           <LanguageSwitcher label={content.languageLabel} compact />
-          <Button href="#login" variant="secondary" size="md" fullWidth>
-            {content.login}
-          </Button>
-          <Button href="#signup" variant="primary" size="md" fullWidth>
-            {content.signup}
+          <Button href="#request" variant="primary" size="md" fullWidth>
+            {content.cta}
+            <Icon name="arrowRight" size={16} />
           </Button>
         </div>
       </div>

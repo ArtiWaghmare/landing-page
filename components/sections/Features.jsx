@@ -9,7 +9,8 @@ export default function Features({ content }) {
         <SectionHeading
           id="features-title"
           eyebrow={content.eyebrow}
-          title={content.title}
+          title={content.titleLead}
+          titleAccent={content.titleAccent}
           subtitle={content.subtitle}
         />
 

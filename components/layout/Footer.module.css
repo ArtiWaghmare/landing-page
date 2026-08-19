@@ -1,7 +1,8 @@
 .footer {
   padding-top: clamp(48px, 6vw, 76px);
-  background: #070c18;
-  color: #9aa3b8;
+  border-top: 1px solid var(--c-border);
+  background: var(--c-surface);
+  color: var(--c-body);
 }
 
 .top {
@@ -19,7 +20,7 @@
   margin-top: 18px;
   font-size: 0.9375rem;
   line-height: 1.7;
-  color: #8791a8;
+  color: var(--c-body);
   text-wrap: pretty;
 }
 
@@ -36,7 +37,7 @@
   height: 38px;
   border-radius: var(--r-sm);
   background: rgba(255, 255, 255, 0.06);
-  color: #c3cad9;
+  color: var(--c-ink-2);
   transition: background-color 0.18s ease, color 0.18s ease;
 }
 
@@ -64,7 +65,7 @@
 
 .link {
   font-size: 0.9rem;
-  color: #8791a8;
+  color: var(--c-body);
   transition: color 0.18s ease;
 }
 
@@ -81,8 +82,8 @@
   justify-content: space-between;
   gap: 24px;
   padding: 30px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--c-border);
+  border-bottom: 1px solid var(--c-border);
 }
 
 .newsTitle {
@@ -94,7 +95,7 @@
 .newsText {
   margin-top: 5px;
   font-size: 0.875rem;
-  color: #8791a8;
+  color: var(--c-body);
 }
 
 .form {
@@ -115,7 +116,7 @@
 .inputIcon {
   position: absolute;
   inset-inline-start: 14px;
-  color: #6f7a91;
+  color: var(--c-muted);
   pointer-events: none;
 }
 
@@ -123,7 +124,7 @@
   width: 100%;
   min-width: 0;
   padding: 12px 16px 12px 42px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid var(--c-border-strong);
   border-radius: var(--r-pill);
   background: rgba(255, 255, 255, 0.05);
   color: #fff;
@@ -131,7 +132,7 @@
 }
 
 .form input::placeholder {
-  color: #6f7a91;
+  color: var(--c-muted);
 }
 
 .form input:focus {
@@ -157,7 +158,7 @@
   padding-block: 26px;
   text-align: center;
   font-size: 0.875rem;
-  color: #6f7a91;
+  color: var(--c-muted);
 }
 
 /* --- Responsive ----------------------------------------------------------- */
