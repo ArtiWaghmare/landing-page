@@ -9,8 +9,12 @@ import Challenge from '@/components/sections/Challenge';
 import Solutions from '@/components/sections/Solutions';
 import WhyChoose from '@/components/sections/WhyChoose';
 import Platform from '@/components/sections/Platform';
-import Testimonials from '@/components/sections/Testimonials';
-import CtaBanner from '@/components/sections/CtaBanner';
+import ImmediateWorkforce from '@/components/sections/ImmediateWorkforce';
+import Corridor from '@/components/sections/Corridor';
+import WhyDifferent from '@/components/sections/WhyDifferent';
+import Industries from '@/components/sections/Industries';
+import BuiltForAbuDhabi from '@/components/sections/BuiltForAbuDhabi';
+import Vision from '@/components/sections/Vision';
 
 /**
  * Page composition. Its only job is to pull the active dictionary once and
@@ -35,8 +39,12 @@ export default function LandingPage() {
         <Solutions content={content.solutions} />
         <WhyChoose content={content.whyChoose} />
         <Platform content={content.platform} />
-        <Testimonials content={content.testimonials} />
-        <CtaBanner content={content.cta} />
+        <ImmediateWorkforce content={content.immediateWorkforce} />
+        <Corridor content={content.corridor} />
+        <WhyDifferent content={content.whyDifferent} />
+        <Industries content={content.industries} />
+        <BuiltForAbuDhabi content={content.builtFor} />
+        <Vision content={content.vision} />
       </main>
 
       <Footer content={content.footer} />

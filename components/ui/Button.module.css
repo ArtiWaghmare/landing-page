@@ -70,6 +70,17 @@
   filter: brightness(1.08);
 }
 
+/* Dark navy on a light/coloured card — for use where the primary variant's
+   yellow would disappear against a yellow card background. */
+.dark {
+  background: var(--c-on-primary);
+  color: #fff;
+}
+
+.dark:hover {
+  background: #060a1e;
+}
+
 /* --- Sizes ---------------------------------------------------------------- */
 
 .sm {

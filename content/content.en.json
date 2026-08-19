@@ -165,84 +165,106 @@
     }
   },
 
-  "testimonials": {
-    "eyebrow": "Client outcomes",
-    "titleLead": "What enterprise employers",
-    "titleAccent": "report",
-    "subtitle": "Results from workforce teams operating at scale across the region.",
+  "immediateWorkforce": {
+    "titleLead": "Immediate Workforce Available Across",
+    "titleAccent": "GCC",
+    "titleTrail": "",
+    "cardTitle": "Need Immediate Joiners?",
+    "leadIn": "Access recruiter-verified candidates already inside",
+    "bold": "UAE, Saudi Arabia, Qatar, Oman, Kuwait and Bahrain",
+    "leadOut": "— reduce hiring turnaround time with workforce already in-region."
+  },
+
+  "corridor": {
+    "titleLead": "India to GCC",
+    "titleItalic": "Workforce",
+    "titleAccent": "Corridor",
+    "panelTitle": "Building Trusted Workforce Mobility",
+    "panelText": "Jobzshala connects verified workforce from India with GCC employers through a structured, technology-enabled deployment process — from profile verification through visa support to post-deployment support."
+  },
+
+  "whyDifferent": {
+    "titleLead": "Why Jobzshala Is",
+    "titleAccent": "Different",
+    "panelTitle": "One Platform. Complete Hiring Visibility",
+    "vsLabel": "VS",
+    "traditional": {
+      "title": "Traditional Job Portals / Agencies",
+      "items": ["Resume database", "Manual hiring", "Fragmented", "Agent-dependent"]
+    },
+    "jobzshala": {
+      "title": "Jobzshala",
+      "items": ["AI + Human Recruiters", "Verified Workforce", "Deployment", "Analytics — one integrated platform"]
+    }
+  },
+
+  "industries": {
+    "titleLead": "Industries We",
+    "titleAccent": "Power",
     "items": [
-      {
-        "id": "contracting",
-        "quote": "We mobilised 400 workers across three Emirates in six weeks. Previously that took two agencies and most of a quarter, and we still had documentation gaps at handover.",
-        "name": "Khalid Al-Mansouri",
-        "role": "Head of Workforce, Gulf Contracting Group",
-        "initials": "KM"
-      },
-      {
-        "id": "hospitality",
-        "quote": "The verification layer is what sold us. Every candidate arrived with medicals and trade certificates already cleared, so onboarding stopped being a bottleneck.",
-        "name": "Reem Al-Sabah",
-        "role": "Director of HR, Riyadh Hospitality Holdings",
-        "initials": "RS"
-      },
-      {
-        "id": "logistics",
-        "quote": "Document expiry alerts alone justified the platform. We went from reactive compliance scrambles to knowing ninety days ahead of every renewal.",
-        "name": "Imran Haque",
-        "role": "Operations Lead, Doha Logistics Partners",
-        "initials": "IH"
-      }
+      "Retail",
+      "Hospitality",
+      "Construction",
+      "Oil & Gas",
+      "Facility Management",
+      "Logistics",
+      "Warehousing",
+      "Manufacturing",
+      "FMCG",
+      "Customer Service"
     ]
   },
 
-  "cta": {
-    "titleLead": "Build your GCC workforce on verified",
-    "titleAccent": "infrastructure",
-    "subtitle": "Tell us the trades, volumes and mobilisation dates. We will come back with a costed, compliant workforce plan.",
-    "primary": "Request Workforce",
-    "secondary": "Create GCC Workforce Profile",
-    "note": "Enterprise onboarding · Typical response within one business day"
+  "builtFor": {
+    "titleLead": "Built for Abu Dhabi. Built",
+    "titleItalic": "for the",
+    "titleAccent": "GCC.",
+    "leadIn": "Abu Dhabi is building one of the world's most innovation-driven economies. Jobzshala strengthens one of the most important growth enablers:",
+    "bold": "trusted workforce infrastructure.",
+    "leadOut": "Our ambition: help businesses hire faster, improve workforce productivity, and enable seamless workforce mobility across the GCC."
+  },
+
+  "vision": {
+    "title": "Our Vision",
+    "paragraphs": [
+      "We're not building another job portal. We're not building another recruitment agency.",
+      "We're building the AI-Native Cross-Border Workforce Infrastructure that helps governments, employers, recruiters and workforce ecosystems source, verify, deploy and manage trusted talent across borders.",
+      "Every growing economy is powered by people. Jobzshala powers trusted workforce mobility across the GCC."
+    ],
+    "hireCard": {
+      "title": "Looking to Hire Workforce?",
+      "text": "Build your workforce faster with AI-powered hiring and verified talent.",
+      "cta": "Request Workforce"
+    },
+    "candidateCard": {
+      "title": "Looking for GCC Opportunities?",
+      "text": "Create your verified workforce profile and access genuine opportunities across the GCC.",
+      "cta": "Create GCC Workforce Profile"
+    }
   },
 
   "footer": {
     "brand": "jobzshala",
-    "description": "AI-native workforce infrastructure for the Gulf — sourcing, verifying, deploying and managing trusted blue-collar talent across six GCC countries.",
-    "newsletter": {
-      "title": "GCC workforce briefing",
-      "description": "Monthly analysis on Gulf labour supply, visa policy and mobilisation costs. No spam.",
-      "placeholder": "you@company.com",
-      "emailLabel": "Work email address",
-      "submit": "Subscribe"
-    },
+    "tagline": "Building Careers, Powering Growth",
+    "description": "Powering the Workforce Behind the GCC Economy. AI-Native Workforce Infrastructure for the Future of GCC Hiring.",
     "columns": [
-      {
-        "id": "employers",
-        "title": "For Employers",
-        "links": ["Request Workforce", "Solutions", "Compliance", "Pricing"]
-      },
-      {
-        "id": "candidates",
-        "title": "For Candidates",
-        "links": ["Create Profile", "Verification", "Deployment Support", "FAQs"]
-      },
       {
         "id": "company",
         "title": "Company",
-        "links": ["About Us", "Careers", "Newsroom", "Contact"]
+        "links": ["About Us", "Contact Us", "Blog", "Careers", "Success Stories"]
+      },
+      {
+        "id": "faq",
+        "title": "FAQ Services",
+        "links": ["Recruitment Solutions", "Workforce Infrastructure", "AI Matching", "Candidate Verification", "Visa Assistance"]
       },
       {
         "id": "legal",
         "title": "Legal",
-        "links": ["Privacy Policy", "Terms of Service", "Data Protection", "Trust & Safety"]
+        "links": ["Privacy Policy", "Terms & Conditions", "Refund Policy", "Cookie Policy"]
       }
     ],
-    "socialLabel": "Follow Jobzshala",
-    "social": [
-      { "id": "linkedin", "label": "LinkedIn" },
-      { "id": "twitter", "label": "X" },
-      { "id": "instagram", "label": "Instagram" },
-      { "id": "youtube", "label": "YouTube" }
-    ],
-    "copyright": "© 2026 Jobzshala. All rights reserved."
+    "countries": ["UAE", "Saudi Arabia", "Qatar", "Oman", "Kuwait", "Bahrain"],
+    "copyright": "Jobzshala 2026 | All rights reserved"
   }
 }

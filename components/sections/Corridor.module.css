@@ -1,0 +1,58 @@
+.title {
+  margin-bottom: clamp(24px, 3vw, 36px);
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  color: #fff;
+}
+
+.italic {
+  font-style: italic;
+  font-weight: 500;
+  color: #fff;
+}
+
+.accent {
+  color: var(--c-accent);
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.9fr);
+  align-items: center;
+  gap: 20px;
+  padding: clamp(24px, 3vw, 36px);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+}
+
+.panelTitle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.panelText {
+  max-width: 480px;
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  color: var(--c-body);
+}
+
+.mapWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  background: radial-gradient(circle at 50% 45%, #0d2444 0%, #041228 70%);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-md);
+}
+
+@media (max-width: 780px) {
+  .panel {
+    grid-template-columns: 1fr;
+  }
+}
