@@ -58,6 +58,9 @@
 
 .highlight {
   position: relative;
+  /* Own stacking context, so the underline below sits behind the text but
+     still above the section background. */
+  isolation: isolate;
   color: var(--c-primary);
   white-space: nowrap;
 }
