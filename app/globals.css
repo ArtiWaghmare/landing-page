@@ -55,7 +55,10 @@
     'Noto Sans Devanagari', 'Nirmala UI', Roboto, Arial, sans-serif;
 
   /* Spacing / shape */
-  --container: 1200px;
+  /* Widened from 1200: at a 1440px viewport that left a ~140px dead margin
+     on each side, well past the prototype's tighter edge inset. Every
+     section shares this one token via .container, so the fix is uniform. */
+  --container: 1320px;
   --gutter: 20px;
   --r-sm: 8px;
   --r-md: 12px;
