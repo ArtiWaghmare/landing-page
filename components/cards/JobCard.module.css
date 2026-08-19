@@ -1,0 +1,140 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  background: var(--c-white);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--c-border-strong);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-3px);
+}
+
+.featured {
+  border-color: var(--c-primary-ring);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  color: var(--c-primary-dark);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.role {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.32;
+}
+
+.company {
+  margin-top: 3px;
+  font-size: 0.875rem;
+  color: var(--c-muted);
+}
+
+.save {
+  flex-shrink: 0;
+  padding: 7px;
+  border-radius: var(--r-sm);
+  color: var(--c-border-strong);
+  transition: color 0.18s ease, background-color 0.18s ease;
+}
+
+.save:hover {
+  background: var(--c-surface);
+  color: var(--c-primary);
+}
+
+.flag {
+  align-self: flex-start;
+  margin-top: 14px;
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  background: var(--c-accent-soft);
+  color: #d64a26;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 18px;
+}
+
+.meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--c-body);
+}
+
+.meta svg {
+  color: var(--c-muted);
+  flex-shrink: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.tag {
+  padding: 5px 12px;
+  border-radius: var(--r-sm);
+  background: var(--c-surface);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--c-ink-2);
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.salary {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--c-ink);
+}
+
+@media (max-width: 420px) {
+  .card {
+    padding: 20px;
+  }
+}
