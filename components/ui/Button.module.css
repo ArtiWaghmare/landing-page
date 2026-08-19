@@ -6,7 +6,8 @@
   font-weight: 600;
   letter-spacing: -0.01em;
   white-space: nowrap;
-  border-radius: var(--r-pill);
+  /* Rounded rectangle, not a full pill — matches the prototype's CTAs. */
+  border-radius: var(--r-md);
   border: 1px solid transparent;
   transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
     transform 0.18s ease, box-shadow 0.18s ease;
