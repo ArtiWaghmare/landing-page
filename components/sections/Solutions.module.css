@@ -1,40 +1,98 @@
-.grid {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 26px;
+.panel {
+  padding: clamp(24px, 3.5vw, 40px) clamp(20px, 3.5vw, 36px);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-bg);
 }
 
-.rail {
-  position: absolute;
-  top: 30px;
-  left: 12.5%;
-  right: 12.5%;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--c-border-strong) 10%,
-    var(--c-border-strong) 90%,
-    transparent
-  );
+.flow {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
 }
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  flex: 1 1 0;
+  min-width: 108px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  text-align: center;
+}
+
+.iconWrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.number {
+  position: absolute;
+  top: -4px;
+  inset-inline-start: -4px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--c-bg);
+  background: var(--c-accent);
+  color: var(--c-on-primary);
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+
+.stepTitle {
+  margin-top: 12px;
+  padding-inline: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--c-ink-2);
+}
+
+/* Its own flex item, so it claims real space in the row rather than being
+   absolutely positioned over neighbouring columns. */
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 40px;
+  color: var(--c-primary);
+}
+
+.caption {
+  margin-top: clamp(20px, 3vw, 32px);
+  padding-top: clamp(16px, 2.4vw, 24px);
+  border-top: 1px solid var(--c-border);
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--c-ink-2);
+}
+
+/* --- Responsive ----------------------------------------------------------- */
 
 @media (max-width: 900px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 36px 24px;
-  }
-
-  .rail {
-    display: none;
+  /* Seven columns no longer fit; scroll horizontally rather than wrap, which
+     would break the step numbering and arrow alignment. */
+  .step {
+    flex: 0 0 122px;
+    min-width: 122px;
   }
 }
 
-@media (max-width: 520px) {
-  .grid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    margin-inline: auto;
+@media (max-width: 480px) {
+  .panel {
+    padding: 22px 16px;
   }
 }

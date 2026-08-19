@@ -115,36 +115,15 @@
     "eyebrow": "Solutions",
     "titleLead": "How Jobzshala",
     "titleAccent": "Works",
-    "subtitle": "From first requisition to redeployment, every stage runs on the same verified data.",
-    "items": [
-      {
-        "id": "source",
-        "number": "01",
-        "icon": "users",
-        "title": "Source",
-        "description": "AI matching against 50,000 verified workforce profiles, filtered by trade, country and mobilisation date."
-      },
-      {
-        "id": "verify",
-        "number": "02",
-        "icon": "shield",
-        "title": "Verify",
-        "description": "Automated checks on identity, trade certification, medical fitness and police clearance before shortlisting."
-      },
-      {
-        "id": "deploy",
-        "number": "03",
-        "icon": "send",
-        "title": "Deploy",
-        "description": "Visa processing, travel and onboarding handled end-to-end, with mobilisation tracked against your timeline."
-      },
-      {
-        "id": "manage",
-        "number": "04",
-        "icon": "chart",
-        "title": "Manage",
-        "description": "Live attendance, document expiry alerts and redeployment readiness in a single operations dashboard."
-      }
+    "caption": "Every stage is managed through one platform.",
+    "steps": [
+      { "id": "requirement", "number": "1", "icon": "requirement", "title": "Employer Raises Requirement" },
+      { "id": "matching", "number": "2", "icon": "matching", "title": "AI Matching Engine Identifies Suitable Workforce" },
+      { "id": "screening", "number": "3", "icon": "screening", "title": "Recruiter Screening & Profile Verification" },
+      { "id": "shortlisting", "number": "4", "icon": "shortlisting", "title": "Employer Shortlisting & Interviews" },
+      { "id": "offer", "number": "5", "icon": "offer", "title": "Offer Management & Documentation" },
+      { "id": "deployment", "number": "6", "icon": "deployment", "title": "Visa, Travel & Workforce Deployment" },
+      { "id": "tracking", "number": "7", "icon": "tracking", "title": "Joining Support & Post-Deployment Tracking" }
     ]
   },
 
