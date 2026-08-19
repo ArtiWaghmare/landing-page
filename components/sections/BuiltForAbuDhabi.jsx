@@ -21,7 +21,9 @@ export default function BuiltForAbuDhabi({ content }) {
       </div>
 
       {/* Sits in normal flow below the text, not as a faded background wash
-          behind it — decorative, so aria-hidden with an empty alt. */}
+          behind it — decorative, so aria-hidden with an empty alt. Below
+          the fold, so no `priority`: that would force an eager preload for
+          an image nobody sees on first paint. */}
       <div className={styles.skyline} aria-hidden="true">
         <Image src={SKYLINE_IMAGE} alt="" fill sizes="100vw" className={styles.skylineImg} />
       </div>

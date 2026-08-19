@@ -4,12 +4,14 @@
 }
 
 .inner {
-  max-width: 760px;
+  max-width: 1100px;
+  text-align: left;
 }
 
 .title {
   font-size: clamp(1.6rem, 3.1vw, 2.25rem);
   font-weight: 800;
+  text-align: left;
   color: #fff;
 }
 
@@ -24,9 +26,11 @@
 }
 
 .text {
+  max-width: 980px;
   margin-top: 16px;
   font-size: 0.875rem;
   line-height: 1.8;
+  text-align: left;
   color: var(--c-body);
 }
 
