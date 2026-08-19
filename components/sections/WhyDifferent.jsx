@@ -2,7 +2,8 @@ import Icon from '@/components/ui/Icon';
 import Image from 'next/image';
 import styles from './WhyDifferent.module.css';
 
-const TEAM_IMAGE = '/images/team-reviewing-documents.jpg';
+/** Real asset — recovered from the pasted reference. */
+const TEAM_IMAGE = '/images/team-reviewing-documents.webp';
 
 export default function WhyDifferent({ content }) {
   const { titleLead, titleAccent, panelTitle, vsLabel, traditional, jobzshala } = content;
