@@ -7,8 +7,7 @@ import styles from './Hero.module.css';
 const HERO_IMAGE = '/hero-workforce.png';
 
 export default function Hero({ content }) {
-  const { badge, titleLead, titleItalic, titleAccent, subtitle, ctaPrimary, ctaSecondary, chips, imageAlt } =
-    content;
+  const { badge, titleLead, titleItalic, titleAccent, subtitle, ctaPrimary, ctaSecondary, chips } = content;
 
   return (
     <section className={styles.hero} id="top">
@@ -19,11 +18,13 @@ export default function Hero({ content }) {
       <div className={styles.skyline} aria-hidden="true" />
 
       {/* The LCP element: eager + high priority, and served as AVIF/WebP at
-          the size the viewport actually needs. */}
-      <div className={styles.photo}>
+          the size the viewport actually needs. Decorative — the headline
+          carries the meaning — so alt is empty, which also means the CSS
+          scene simply shows through if the artwork is ever missing. */}
+      <div className={styles.photo} aria-hidden="true">
         <Image
           src={HERO_IMAGE}
-          alt={imageAlt}
+          alt=""
           fill
           priority
           sizes="100vw"

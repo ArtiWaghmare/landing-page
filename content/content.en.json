@@ -37,8 +37,7 @@
       { "id": "verified", "label": "Verified Workforce" },
       { "id": "deployment", "label": "End-to-End Deployment" },
       { "id": "visibility", "label": "Real-Time Visibility" }
-    ],
-    "imageAlt": "Blue-collar and professional workers deployed across the GCC"
+    ]
   },
 
   "trust": {
