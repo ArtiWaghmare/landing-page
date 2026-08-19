@@ -12,25 +12,26 @@
 .pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
+  max-width: 980px;
 }
 
 .pill {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 8px 15px;
+  gap: 5px;
+  padding: 5px 12px;
   border: 1px solid var(--c-border-strong);
   border-radius: var(--r-pill);
   background: var(--c-surface);
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 600;
   color: var(--c-ink-2);
 }
 
 .dot {
-  width: 5px;
-  height: 5px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
   background: var(--c-accent);
   flex-shrink: 0;
