@@ -8,6 +8,7 @@ import TrustSection from '@/components/sections/TrustSection';
 import Challenge from '@/components/sections/Challenge';
 import Solutions from '@/components/sections/Solutions';
 import WhyChoose from '@/components/sections/WhyChoose';
+import Platform from '@/components/sections/Platform';
 import Testimonials from '@/components/sections/Testimonials';
 import CtaBanner from '@/components/sections/CtaBanner';
 
@@ -33,6 +34,7 @@ export default function LandingPage() {
         <Challenge content={content.challenge} />
         <Solutions content={content.solutions} />
         <WhyChoose content={content.whyChoose} />
+        <Platform content={content.platform} />
         <Testimonials content={content.testimonials} />
         <CtaBanner content={content.cta} />
       </main>

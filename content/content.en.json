@@ -144,6 +144,27 @@
     "cta": "Full Capability List"
   },
 
+  "platform": {
+    "trust": {
+      "title": "Trust & Verification",
+      "leadIn": "Every candidate is",
+      "terms": ["Recruiter-Verified", "Document-Validated", "Skill-Assessed", "Interview-Ready"],
+      "leadOut": "before an employer ever sees the profile.",
+      "tagline": "Employers deserve verified workforce. Candidates deserve genuine opportunities."
+    },
+    "capabilities": {
+      "title": "One Platform. Complete Hiring Visibility",
+      "items": [
+        "Candidate App",
+        "Employer Dashboard",
+        "Recruiter Workspace",
+        "AI Matching Engine",
+        "WhatsApp Onboarding",
+        "Deployment Management"
+      ]
+    }
+  },
+
   "testimonials": {
     "eyebrow": "Client outcomes",
     "titleLead": "What enterprise employers",

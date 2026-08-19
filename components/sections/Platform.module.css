@@ -1,0 +1,87 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panelTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* --- Trust & Verification -------------------------------------------------- */
+
+.trustPanel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(20px, 3vw, 30px) clamp(20px, 3.5vw, 36px);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+}
+
+.trustCopy {
+  max-width: 640px;
+}
+
+.trustText {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--c-body);
+}
+
+.trustText strong {
+  color: var(--c-ink-2);
+  font-weight: 700;
+}
+
+/* --- One Platform / capabilities ------------------------------------------ */
+
+.capabilitiesPanel {
+  padding: clamp(20px, 3vw, 30px) clamp(20px, 3.5vw, 36px);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--c-ink-2);
+}
+
+.pill svg {
+  color: var(--c-accent);
+  flex-shrink: 0;
+}
+
+/* --- Responsive ----------------------------------------------------------- */
+
+@media (max-width: 640px) {
+  .trustPanel {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .trustCopy {
+    max-width: 100%;
+  }
+}
