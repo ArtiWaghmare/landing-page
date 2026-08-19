@@ -57,11 +57,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 190px;
+  min-height: 200px;
   padding: 24px;
   border-radius: var(--r-lg);
 }
@@ -75,7 +71,9 @@
 }
 
 .cardCopy {
-  max-width: 260px;
+  position: relative;
+  z-index: 1;
+  max-width: 58%;
 }
 
 .cardTitle {
@@ -103,16 +101,22 @@
   margin-top: 16px;
 }
 
+/* Bleeds off the card's bottom-right corner rather than floating as a
+   small contained thumbnail. `contain` (not `cover`) keeps the whole cutout
+   readable — these are stock photos with a lot of transparent margin around
+   the subject, so `cover` would zoom in and crop the figure oddly. */
 .cardPhoto {
-  position: relative;
-  flex-shrink: 0;
-  width: 110px;
-  height: 150px;
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  z-index: 0;
+  width: 48%;
+  height: 100%;
 }
 
 .cardPhotoImg {
   object-fit: contain;
-  object-position: bottom center;
+  object-position: bottom right;
 }
 
 /* --- Responsive ----------------------------------------------------------- */
@@ -133,11 +137,6 @@
   }
 
   .card {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .cardPhoto {
-    align-self: flex-end;
+    min-height: 230px;
   }
 }
