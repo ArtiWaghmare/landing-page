@@ -9,11 +9,6 @@ export default function BuiltForAbuDhabi({ content }) {
 
   return (
     <section className={styles.section} id="built-for" aria-labelledby="built-for-title">
-      <div className={styles.skyline} aria-hidden="true">
-        <Image src={SKYLINE_IMAGE} alt="" fill sizes="100vw" className={styles.skylineImg} />
-      </div>
-      <div className={styles.veil} aria-hidden="true" />
-
       <div className={`container ${styles.inner}`}>
         <h2 className={styles.title} id="built-for-title">
           {titleLead} <em className={styles.italic}>{titleItalic}</em>{' '}
@@ -23,6 +18,12 @@ export default function BuiltForAbuDhabi({ content }) {
         <p className={styles.text}>
           {leadIn} <strong>{bold}</strong> {leadOut}
         </p>
+      </div>
+
+      {/* Sits in normal flow below the text, not as a faded background wash
+          behind it — decorative, so aria-hidden with an empty alt. */}
+      <div className={styles.skyline} aria-hidden="true">
+        <Image src={SKYLINE_IMAGE} alt="" fill sizes="100vw" className={styles.skylineImg} />
       </div>
     </section>
   );
