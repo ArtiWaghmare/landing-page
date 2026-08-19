@@ -1,31 +1,40 @@
 .logo {
   display: inline-flex;
-  align-items: center;
-}
-
-.text {
-  display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
 
-.word {
+.lockup {
   display: inline-flex;
   align-items: center;
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-size: 1.4rem;
+  font-weight: 700;
   line-height: 1;
-  letter-spacing: -0.04em;
-  color: #fff;
+  letter-spacing: -0.035em;
 }
 
-/* Amber slab carrying the second half of the wordmark. */
-.badge {
-  margin-inline-start: 1px;
-  padding: 2px 7px 3px;
-  border-radius: 6px;
-  background: var(--c-primary);
-  color: var(--c-on-primary);
+/* "j" + pin + "bz" */
+.blue {
+  display: inline-flex;
+  align-items: center;
+  color: var(--c-brand-blue);
+}
+
+/* Sized in em so the mark tracks the wordmark at every breakpoint. */
+.pin {
+  width: 0.62em;
+  height: 0.82em;
+  margin-inline: -0.02em;
+  transform: translateY(0.02em);
+}
+
+/* "shala" reversed out of the yellow slab. */
+.slab {
+  margin-inline-start: 0.08em;
+  padding: 0.1em 0.2em 0.14em 0.14em;
+  border-start-end-radius: 0.62em;
+  background: var(--c-brand-yellow);
+  color: #fff;
 }
 
 .tagline {
@@ -38,8 +47,8 @@
 }
 
 @media (max-width: 420px) {
-  .word {
-    font-size: 1.25rem;
+  .lockup {
+    font-size: 1.18rem;
   }
   .tagline {
     display: none;
