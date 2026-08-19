@@ -1,0 +1,102 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  border-radius: var(--r-pill);
+  border: 1px solid transparent;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
+    transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* --- Variants ------------------------------------------------------------- */
+
+.primary {
+  background: var(--c-primary);
+  color: #fff;
+  box-shadow: var(--shadow-brand);
+}
+
+.primary:hover {
+  background: var(--c-primary-dark);
+}
+
+.secondary {
+  background: var(--c-white);
+  color: var(--c-ink);
+  border-color: var(--c-border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.secondary:hover {
+  border-color: var(--c-primary);
+  color: var(--c-primary);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--c-ink-2);
+}
+
+.ghost:hover {
+  background: var(--c-surface-2);
+  color: var(--c-primary);
+}
+
+.soft {
+  background: var(--c-primary-soft);
+  color: var(--c-primary-dark);
+}
+
+.soft:hover {
+  background: #dfe5ff;
+}
+
+/* Sits on the dark CTA band. */
+.inverse {
+  background: #fff;
+  color: var(--c-primary-dark);
+}
+
+.inverse:hover {
+  background: #f0f3ff;
+}
+
+.inverseOutline {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.inverseOutline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* --- Sizes ---------------------------------------------------------------- */
+
+.sm {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+}
+
+.md {
+  padding: 11px 22px;
+  font-size: 0.9375rem;
+}
+
+.lg {
+  padding: 15px 30px;
+  font-size: 1rem;
+}
+
+.full {
+  width: 100%;
+}
