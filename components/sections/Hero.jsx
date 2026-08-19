@@ -1,19 +1,37 @@
+import Image from 'next/image';
 import Icon from '@/components/ui/Icon';
 import Button from '@/components/ui/Button';
 import styles from './Hero.module.css';
 
+/** Flattened hero scene: skyline, GCC lightning map, water and workforce. */
+const HERO_IMAGE = '/hero-workforce.png';
+
 export default function Hero({ content }) {
-  const { badge, titleLead, titleItalic, titleAccent, subtitle, ctaPrimary, ctaSecondary, chips } = content;
+  const { badge, titleLead, titleItalic, titleAccent, subtitle, ctaPrimary, ctaSecondary, chips, imageAlt } =
+    content;
 
   return (
     <section className={styles.hero} id="top">
-      {/* Storm backdrop, built from gradients so it costs nothing on the
-          critical path. Dropping hero-workforce.png into /public layers the
-          real photography on top; if the file is absent nothing breaks. */}
+      {/* Fallback scene, drawn in CSS. It shows through until the exported
+          artwork is in place, and sits behind it afterwards. */}
       <div className={styles.sky} aria-hidden="true" />
       <div className={styles.bolts} aria-hidden="true" />
       <div className={styles.skyline} aria-hidden="true" />
-      <div className={styles.photo} aria-hidden="true" />
+
+      {/* The LCP element: eager + high priority, and served as AVIF/WebP at
+          the size the viewport actually needs. */}
+      <div className={styles.photo}>
+        <Image
+          src={HERO_IMAGE}
+          alt={imageAlt}
+          fill
+          priority
+          sizes="100vw"
+          quality={82}
+          className={styles.photoImg}
+        />
+      </div>
+
       <div className={styles.veil} aria-hidden="true" />
 
       <div className={`container ${styles.inner}`}>
