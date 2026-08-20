@@ -10,12 +10,12 @@
     "check:content": "node scripts/check-content.mjs"
   },
   "dependencies": {
-    "next": "15.1.6",
+    "next": "^15.5.21",
     "react": "19.0.0",
     "react-dom": "19.0.0"
   },
   "devDependencies": {
     "eslint": "^9.39.5",
-    "eslint-config-next": "^15.1.6"
+    "eslint-config-next": "^15.2.0"
   }
 }
