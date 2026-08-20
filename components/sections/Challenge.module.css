@@ -65,29 +65,44 @@
 
 .side {
   position: relative;
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.side:first-of-type {
+  justify-self: start;
+}
+
+.side:last-of-type {
+  justify-self: end;
+}
+
+.sideIcon {
+  display: block;
 }
 
 .sideTitle {
   margin-top: 14px;
-  font-size: 1rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: #fff;
 }
 
 .sideList {
-  display: inline-flex;
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
   margin-top: 14px;
-  text-align: start;
+  text-align: left;
 }
 
 .sideList li {
   position: relative;
   padding-inline-start: 14px;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--c-body);
 }
@@ -100,35 +115,53 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--c-muted);
+  background: var(--c-white);
 }
 
 .mission {
   position: relative;
   z-index: 1;
-  padding: 22px 22px 24px;
+  padding: 24px 22px;
   border-radius: var(--r-md);
   background: var(--c-primary);
   text-align: center;
   box-shadow: var(--shadow-brand);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.missionIcon {
+  display: block;
+  margin-inline: auto;
 }
 
 .missionTitle {
   margin-top: 12px;
-  font-size: 1.0625rem;
+  font-size: 1.15rem;
   font-weight: 800;
   color: var(--c-on-primary);
 }
 
 .missionText {
   margin-top: 8px;
-  font-size: 0.75rem;
+  font-size: 0.785rem;
   line-height: 1.6;
-  color: rgba(10, 14, 39, 0.82);
+  color: rgba(10, 14, 39, 0.85);
+  text-wrap: pretty;
 }
 
 .mission a {
-  margin-top: 16px;
+  margin-top: 18px;
+  border: 1.5px solid var(--c-on-primary) !important;
+  color: var(--c-on-primary) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.mission a:hover {
+  background: rgba(0, 34, 53, 0.08) !important;
 }
 
 /* --- Responsive ----------------------------------------------------------- */

@@ -1,5 +1,4 @@
 import SectionHeading from '@/components/ui/SectionHeading';
-import Icon from '@/components/ui/Icon';
 import StepIcon from './StepIcons';
 import styles from './Solutions.module.css';
 
@@ -31,7 +30,7 @@ export default function Solutions({ content }) {
 
                 {i < steps.length - 1 ? (
                   <span className={styles.arrow} aria-hidden="true">
-                    <Icon name="arrowRight" size={16} />
+                    <img src="/images/arrow.png" alt="" width={24} height={15} />
                   </span>
                 ) : null}
               </li>

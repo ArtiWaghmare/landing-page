@@ -13,7 +13,6 @@ export default function Industries({ content }) {
         <ul className={styles.pills}>
           {items.map((item) => (
             <li key={item} className={styles.pill}>
-              <span className={styles.dot} aria-hidden="true" />
               {item}
             </li>
           ))}

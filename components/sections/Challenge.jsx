@@ -1,5 +1,5 @@
+import Image from 'next/image';
 import Button from '@/components/ui/Button';
-import { EmployerAvatar, CandidateAvatar, MissionGear } from './ChallengeIcons';
 import styles from './Challenge.module.css';
 
 export default function Challenge({ content }) {
@@ -35,7 +35,13 @@ export default function Challenge({ content }) {
             </svg>
 
             <div className={styles.side}>
-              <EmployerAvatar size={44} />
+              <Image
+                src="/images/challenge-employer.png"
+                width={43}
+                height={60}
+                alt=""
+                className={styles.sideIcon}
+              />
               <h4 className={styles.sideTitle}>{employers.title}</h4>
               <ul className={styles.sideList}>
                 {employers.items.map((item) => (
@@ -45,7 +51,13 @@ export default function Challenge({ content }) {
             </div>
 
             <div className={styles.mission}>
-              <MissionGear size={40} />
+              <Image
+                src="/images/challenge-mission.png"
+                width={60}
+                height={60}
+                alt=""
+                className={styles.missionIcon}
+              />
               <h4 className={styles.missionTitle}>{mission.title}</h4>
               <p className={styles.missionText}>{mission.description}</p>
               <Button href="#about" variant="primary" size="sm">
@@ -54,7 +66,13 @@ export default function Challenge({ content }) {
             </div>
 
             <div className={styles.side}>
-              <CandidateAvatar size={44} />
+              <Image
+                src="/images/challenge-candidate.png"
+                width={44}
+                height={60}
+                alt=""
+                className={styles.sideIcon}
+              />
               <h4 className={styles.sideTitle}>{candidates.title}</h4>
               <ul className={styles.sideList}>
                 {candidates.items.map((item) => (

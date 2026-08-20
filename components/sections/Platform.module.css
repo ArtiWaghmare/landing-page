@@ -17,10 +17,10 @@
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding: clamp(20px, 3vw, 30px) clamp(20px, 3.5vw, 36px);
-  border: 1px solid var(--c-border);
-  border-radius: var(--r-lg);
-  background: var(--c-surface);
+  padding: clamp(28px, 4vw, 44px) clamp(28px, 4vw, 44px);
+  border: 1px solid #2C3B52;
+  border-radius: 8px;
+  background: #0a1628;
 }
 
 .trustCopy {
@@ -42,10 +42,10 @@
 /* --- One Platform / capabilities ------------------------------------------ */
 
 .capabilitiesPanel {
-  padding: clamp(20px, 3vw, 30px) clamp(20px, 3.5vw, 36px);
-  border: 1px solid var(--c-border);
-  border-radius: var(--r-lg);
-  background: var(--c-surface);
+  padding: clamp(28px, 4vw, 44px) clamp(28px, 4vw, 44px);
+  border: 1px solid #2C3B52;
+  border-radius: 8px;
+  background: #0a1628;
 }
 
 .pills {
@@ -59,13 +59,13 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 7px 14px;
-  border: 1px solid var(--c-border-strong);
-  border-radius: var(--r-sm);
-  background: rgba(255, 255, 255, 0.04);
-  font-size: 0.75rem;
+  padding: 8px 16px;
+  border: 1px solid #2C3B52;
+  border-radius: 6px;
+  background: rgba(0, 102, 204, 0.08);
+  font-size: 0.65rem;
   font-weight: 600;
-  color: var(--c-ink-2);
+  color: #ffffff;
 }
 
 .pill svg {

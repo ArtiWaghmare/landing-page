@@ -15,28 +15,41 @@
 
 .step {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   flex: 1 1 0;
   min-width: 108px;
+  gap: 12px;
 }
 
 .content {
   display: flex;
   flex-direction: column;
   align-items: center;
-  flex: 1;
+  justify-content: center;
+  flex: 0 0 120px;
+  width: 120px;
   text-align: center;
+  background-color: #0a1628;
+  padding: 15px 1px 8px 8px;
+  position: relative;
+  min-height: 180px;
+  border-radius: 8px;
+  border: 0.3px solid #2C3B52;
 }
 
 .iconWrap {
   position: relative;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .number {
   position: absolute;
-  top: -4px;
-  inset-inline-start: -4px;
+  top: -30px;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
   display: grid;
   place-items: center;
   width: 20px;
@@ -47,6 +60,7 @@
   color: var(--c-on-primary);
   font-size: 0.6875rem;
   font-weight: 700;
+  z-index: 10;
 }
 
 .stepTitle {
@@ -55,7 +69,7 @@
   font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.5;
-  color: var(--c-ink-2);
+  color: #ffffff;
 }
 
 /* Its own flex item, so it claims real space in the row rather than being
@@ -65,9 +79,17 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: 20px;
-  height: 40px;
+  width: auto;
+  height: auto;
+  min-height: 24px;
+  
   color: var(--c-primary);
+}
+
+.arrow img {
+  display: block;
+  width: 24px;
+  height: 15px;
 }
 
 .caption {

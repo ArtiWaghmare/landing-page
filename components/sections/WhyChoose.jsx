@@ -11,7 +11,7 @@ import styles from './WhyChoose.module.css';
  * in its absence. Drop the export at this path in /public and it appears
  * with no code change.
  */
-const TEAM_IMAGE = '/why-choose-team.png';
+const TEAM_IMAGE = '/images/choose.png';
 
 export default function WhyChoose({ content }) {
   const { titleLead, titleItalic, titleAccent, panelTitle, capabilities, quote, cta } = content;

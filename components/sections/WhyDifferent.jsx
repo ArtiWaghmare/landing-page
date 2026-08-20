@@ -16,42 +16,41 @@ export default function WhyDifferent({ content }) {
         </h2>
 
         <div className={styles.panel}>
-          <div className={styles.copy}>
-            <h3 className={styles.panelTitle}>{panelTitle}</h3>
+          {/* Panel title — spans left+VS+right columns */}
+          <h3 className={styles.panelTitle}>{panelTitle}</h3>
 
-            <div className={styles.compare}>
-              <div className={styles.column}>
-                <h4 className={styles.columnTitle}>{traditional.title}</h4>
-                <ul className={styles.list}>
-                  {traditional.items.map((item) => (
-                    <li key={item} className={styles.negative}>
-                      <Icon name="close" size={13} />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <span className={styles.vs} aria-hidden="true">
-                {vsLabel}
-              </span>
-
-              <div className={styles.column}>
-                <h4 className={`${styles.columnTitle} ${styles.columnTitleAccent}`}>{jobzshala.title}</h4>
-                <ul className={styles.list}>
-                  {jobzshala.items.map((item) => (
-                    <li key={item} className={styles.positive}>
-                      <Icon name="check" size={13} />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+          {/* Left column — Traditional */}
+          <div className={styles.columnLeft}>
+            <h4 className={styles.columnTitle}>{traditional.title}</h4>
+            <ul className={styles.list}>
+              {traditional.items.map((item) => (
+                <li key={item} className={styles.negative}>
+                  <Icon name="close" size={13} />
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
 
-          {/* Decorative — the comparison table carries the meaning — so the
-              photo is aria-hidden with an empty alt. */}
+          {/* VS badge — centered in its own 80px column */}
+          <span className={styles.vs} aria-hidden="true">
+            {vsLabel}
+          </span>
+
+          {/* Right column — Jobzshala */}
+          <div className={styles.columnRight}>
+            <h4 className={`${styles.columnTitle} ${styles.columnTitleAccent}`}>{jobzshala.title}</h4>
+            <ul className={styles.list}>
+              {jobzshala.items.map((item) => (
+                <li key={item} className={styles.positive}>
+                  <Icon name="check" size={13} />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Decorative photo */}
           <div className={styles.photo} aria-hidden="true">
             <Image src={TEAM_IMAGE} alt="" fill sizes="(max-width: 900px) 0px, 40vw" className={styles.photoImg} />
           </div>
@@ -60,3 +59,4 @@ export default function WhyDifferent({ content }) {
     </section>
   );
 }
+

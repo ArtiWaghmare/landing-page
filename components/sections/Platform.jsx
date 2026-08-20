@@ -25,7 +25,7 @@ export default function Platform({ content }) {
               {trust.tagline}
             </p>
           </div>
-          <ShieldCheck size={64} />
+          <ShieldCheck size={96} />
         </div>
 
         <div className={styles.capabilitiesPanel}>

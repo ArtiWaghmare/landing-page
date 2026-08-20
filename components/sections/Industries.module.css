@@ -12,27 +12,26 @@
 .pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 14px;
   max-width: 980px;
+  margin-top: 24px;
 }
 
 .pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 12px;
-  border: 1px solid var(--c-border-strong);
-  border-radius: var(--r-pill);
-  background: var(--c-surface);
-  font-size: 0.6875rem;
+  padding: 10px 18px;
+  border: 1px solid #2C3B52;
+  border-radius: 25px;
+  background: rgba(0, 102, 204, 0.08);
+  font-size: 0.75rem;
   font-weight: 600;
-  color: var(--c-ink-2);
+  color: #ffffff;
+  transition: all 0.2s ease;
 }
 
-.dot {
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--c-accent);
-  flex-shrink: 0;
+.pill:hover {
+  background: rgba(0, 178, 255, 0.15);
+  border-color: var(--c-accent);
+  transform: translateY(-1px);
 }
